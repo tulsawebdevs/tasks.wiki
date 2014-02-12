@@ -8,10 +8,37 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 
 1. [Create a post on our website](http://tulsawebdevs.org/wp-admin/post-new.php)
     - Make sure you check the "Meetings" and "Events" Categories
+    - Copy/paste this content into the "Text" tab and update the {Month}, {Day} :
+```
+<strong>When</strong>: Monday, {Month} {Day} @ 6pm
+
+<strong>Where</strong>: <a href="http://www.i2e.org/wp-content/uploads/2012/02/tulsamap_2012.jpg">i2E Tulsa</a> <a href="http://goo.gl/maps/6qtGG">618 E. 3rd Street</a>.
+
+<strong>Agenda</strong>:
+<ol>
+	<li>6pm - 6:30pm: Eat, mingle, announcements</li>
+	<li>6:30pm: Break out into sessions/sub-groups
+<ul>
+	<li>Do introductions in each break-out group</li>
+</ul>
+</li>
+	<li>7:30pm: Vote on next month's sessions</li>
+	<li>7:45pm: Leave to another venue
+<ul>
+	<li>Typically <a href="http://goo.gl/maps/7pa1d">Chimera</a> or <a href="http://goo.gl/maps/SQRXP">McNellie's</a></li>
+	<li>Before leaving, create <a href="https://github.com/tulsawebdevs/tasks/wiki/How-to-do-a-meeting#wiki-online-artifacts-10-15-minutes">Online artifacts</a> for the next meeting</li>
+</ul>
+</li>
+</ol>
+<h1>RSVP:</h1>
+<h5><a href="{facebook-event-url}">Facebook</a></h5>
+<h5><a href="{gplus-event-url}">Google+</a></h5>
+```
 2. Create an event in [our Facebook group](https://www.facebook.com/groups/199713962534/events/) and link it to the website post.
 3. Create an event in [our Google+ group](https://plus.google.com/u/0/communities/105329276617610687480) and link it to the website post.
-4. Update the RSVP links in [the "Home - Call to Action" widget text on the website](http://tulsawebdevs.org/wp-admin/widgets.php) to match the new Facebook and Google+ event pages 
-4. Tweet about the event an mention [@tulsawebdevs](http://twitter.com/tulsawebdevs/) for a retweet
+4. Update the post you made with links to {facebook-event-url} and {gplus-event-url}
+5. Update the RSVP links in [the "Home - Call to Action" widget text on the website](http://tulsawebdevs.org/wp-admin/widgets.php) to match the new Facebook and Google+ event pages 
+6. Tweet about the event an mention [@tulsawebdevs](http://twitter.com/tulsawebdevs/) for a retweet
 
 ## Meeting day logistics
 
