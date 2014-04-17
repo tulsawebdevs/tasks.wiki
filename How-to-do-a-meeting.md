@@ -59,5 +59,5 @@ We are pretty loose on agenda, but we should try to stick to this rough format:
     - Do introductions in each break-out group
 3. 7:30pm: Vote on next month's topics
 4. 7:45pm: Leave to another venue
-    - Typically [Fassler Hall](http://goo.gl/maps/WTcr6) or [McNellie's](https://maps.google.com/maps?q=James+E.+McNellie%27s+Public+House,+East+1st+Street,+Tulsa,+OK&hl=en&sll=36.152302,-95.87801&sspn=0.790613,1.454315&oq=McN&t=m&z=16&iwloc=A)
+    - Typically [McNellie's](https://maps.google.com/maps?q=James+E.+McNellie%27s+Public+House,+East+1st+Street,+Tulsa,+OK&hl=en&sll=36.152302,-95.87801&sspn=0.790613,1.454315&oq=McN&t=m&z=16&iwloc=A)
     - Before leaving, someone should start the [Online artifacts](https://github.com/tulsawebdevs/tasks/wiki/How-to-do-a-meeting#wiki-online-artifacts) for the next meeting
