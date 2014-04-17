@@ -25,7 +25,7 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 	<li>7:30pm: Vote on next month's sessions</li>
 	<li>7:45pm: Leave to another venue
 <ul>
-	<li>Typically <a href="http://goo.gl/maps/7pa1d">Chimera</a> or <a href="http://goo.gl/maps/SQRXP">McNellie's</a></li>
+	<li>Typically <a href="http://goo.gl/maps/SQRXP">McNellie's</a></li>
 	<li>Before leaving, create <a href="https://github.com/tulsawebdevs/tasks/wiki/How-to-do-a-meeting#wiki-online-artifacts-10-15-minutes">Online artifacts</a> for the next meeting</li>
 </ul>
 </li>
