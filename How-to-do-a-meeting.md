@@ -8,7 +8,9 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 
 1. [Create a post on our website](http://tulsawebdevs.org/wp-admin/post-new.php)
     - Make sure you check the "Meetings" and "Events" Categories
-    - Copy/paste this content into the "Text" tab and update the {Month}, {Day} :
+    - Copy/paste this content into the "Text" tab
+    - Update the {Month}, {Day}
+    - Update the Agenda `<ul>` with an `<li>` element for each topic
 ```
 <strong>When</strong>: Monday, {Month} {Day} @ 6pm
 
