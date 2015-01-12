@@ -59,12 +59,11 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 
 ## Meeting agenda
 
-We are pretty loose on agenda, but we should try to stick to this rough format:
-
-1. 6pm - 6:30pm: Eat, mingle, announcements
-2. 6:30pm: Break out into sessions/sub-groups
-    - Do introductions in each break-out group
-3. 7:30pm: Vote on next month's topics
-4. 7:45pm: Leave to another venue
-    - Typically [McNellie's](https://maps.google.com/maps?q=James+E.+McNellie%27s+Public+House,+East+1st+Street,+Tulsa,+OK&hl=en&sll=36.152302,-95.87801&sspn=0.790613,1.454315&oq=McN&t=m&z=16&iwloc=A)
-    - Before leaving, someone should start the [Online artifacts](https://github.com/tulsawebdevs/tasks/wiki/How-to-do-a-meeting#wiki-online-artifacts) for the next meeting
+We have gotten more tight on the agenda - particularly announcements - so we try to stick to this format:
+* 6pm – 6:30pm: Eat, mingle, announcements (5 minutes each):
+  * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=January%20Announcement:)
+* 6:30pm: Break out into sessions/sub-groups:
+  * Note: Do introductions in each break-out group
+  * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=January%20Session:) - tech talk, hour of hacking, etc.
+* 7:45pm: Leave to another venue
+  * Typically McNellie’s
