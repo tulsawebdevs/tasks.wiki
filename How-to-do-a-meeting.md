@@ -9,26 +9,31 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 1. [Create a post on our website](http://tulsawebdevs.org/wp-admin/post-new.php)
     - Make sure you check the "Meetings" and "Events" Categories
     - Copy/paste this content into the "Text" tab
-    - Update the {Month}, {Day}
-    - Update the Agenda `<ul>` with an `<li>` element for each topic
+    - Update all the {Month}, {Day} tokens
+    - Update the Agenda `<ul>`s with an `<li>` element for each known announcement or topic
 ```
-<strong>When</strong>: Monday, {Month} {Day} @ 6pm
+<strong>When</strong>: Monday, {Month} {Date} @ 6pm
 
 <strong>Where</strong>: <a href="http://www.i2e.org/wp-content/uploads/2012/02/tulsamap_2012.jpg">i2E Tulsa</a> <a href="http://goo.gl/maps/6qtGG">618 E. 3rd Street</a>.
 
 <strong>Agenda</strong>:
 <ol>
-	<li>6pm - 6:30pm: Eat, mingle, announcements</li>
-	<li>6:30pm: Break out into sessions/sub-groups
+	<li>6pm - 6:30pm: Eat, mingle, announcements (5 minutes each):
 <ul>
-	<li>Do introductions in each break-out group</li>
+	<li><a href="https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:" target="_blank">File a GitHub issue to add your own announcement</a></li>
 </ul>
 </li>
-	<li>7:30pm: Vote on next month's sessions</li>
+	<li>6:30pm: Break out into sessions/sub-groups:
+<ul>
+	<li>Note: Do introductions in each break-out group</li>
+	<li>Tulsa Lambda Lounge
+<ul>
+	<li><a href="https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:" target="_blank">File a GitHub issue to add your own session</a></li>
+</ul>
+</li>
 	<li>7:45pm: Leave to another venue
 <ul>
 	<li>Typically <a href="http://goo.gl/maps/SQRXP">McNellie's</a></li>
-	<li>Before leaving, create <a href="https://github.com/tulsawebdevs/tasks/wiki/How-to-do-a-meeting#wiki-online-artifacts-10-15-minutes">Online artifacts</a> for the next meeting</li>
 </ul>
 </li>
 </ol>
