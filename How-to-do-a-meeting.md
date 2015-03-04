@@ -33,7 +33,7 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 </li>
 	<li>7:45pm: Leave to another venue
 <ul>
-	<li>Typically <a href="http://goo.gl/maps/SQRXP">McNellie's</a></li>
+	<li>Typically <a href="http://www.openstreetmap.org/way/250493824">McNellie's</a></li>
 </ul>
 </li>
 </ol>
@@ -45,7 +45,8 @@ Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For e
 3. Create an event in [our Google+ group](https://plus.google.com/u/0/communities/105329276617610687480) and link it to the website post.
 4. Update the post you made with links to {facebook-event-url} and {gplus-event-url}
 5. Update the RSVP links in [the "Home - Call to Action" widget text on the website](http://tulsawebdevs.org/wp-admin/widgets.php) to match the new Facebook and Google+ event pages 
-6. Tweet about the event and mention [@tulsawebdevs](http://twitter.com/tulsawebdevs/) for a retweet
+6. Update [the "Next Meeting" slider post](http://tulsawebdevs.org/wp-admin/post.php?post=1474&action=edit)
+7. Tweet about the event and mention [@tulsawebdevs](http://twitter.com/tulsawebdevs/) for a retweet
 
 ## Meeting day logistics
 
