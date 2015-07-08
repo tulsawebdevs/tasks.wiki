@@ -2,8 +2,9 @@
 
 # Information about a meeting
 
-## Looking for the next TWD meeting and when/where it's occuring
+## Looking for the next TWD meeting and when/where it's occurring
 ## I need to know what topics are being talked about at the next meeting.
+# I want to get connected with the group on different social medias
 
 # Projects
 
