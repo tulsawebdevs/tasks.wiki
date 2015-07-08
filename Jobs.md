@@ -11,3 +11,5 @@
 # I need to know what topics are being talked about at the next meeting.
 # When I want to start learning about how to use git or github
 # I'm looking for someone to help me learn how to develop
+# I wasn't able to attend the meeting but would like a summary of the content
+# I'm looking to give a talk and need help with creating a talk and it's resources ( content kits )
