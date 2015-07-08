@@ -9,3 +9,5 @@
 # When I want to lean more about TWD projects
 # I would like to contribute to a certain type of project
 # I need to know what topics are being talked about at the next meeting.
+# When I want to start learning about how to use git or github
+# I'm looking for someone to help me learn how to develop
