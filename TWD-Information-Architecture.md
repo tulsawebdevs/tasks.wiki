@@ -5,6 +5,7 @@ Start efforts to design it as an eventual usergroups.io attempt?
 Tulsa Web Devs initial IA meeting goals
 
 Apply the jobs to be done philosophy.
+[[Jobs]]
 
 *Carlos framework*
 Awareness -> Consideration -> Decision
