@@ -8,4 +8,4 @@
 # Needing to know what event to attend from numerous events
 # When I want to lean more about TWD projects
 # I would like to contribute to a certain type of project
-# I need to know what topics are bing talked about at the next meeting.
+# I need to know what topics are being talked about at the next meeting.
