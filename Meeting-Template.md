@@ -1,3 +1,7 @@
+**RSVP**:
+* [Facebook]({facebook-event-url})
+* [Google+]({gplus-event-url})
+
 **When**: Monday, {Month} {Date} @ 6pm
 
 **Where**: [i2E Tulsa](http://www.i2e.org/wp-content/uploads/2012/02/tulsamap_2012.jpg), [618 E. 3rd Street](http://goo.gl/maps/6qtGG).
@@ -11,7 +15,3 @@
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
 3. 7:45pm - 8pm: Leave to another venue
    * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
-
-**RSVP**:
-[Facebook]({facebook-event-url})
-[Google+]({gplus-event-url})
