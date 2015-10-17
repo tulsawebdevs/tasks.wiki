@@ -9,6 +9,8 @@
 **Agenda**:
 
 1. 6pm - 6:30pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+   * We need volunteers to put on [2016 Tulsa Web Devs Workshops at 36°N](https://github.com/tulsawebdevs/tasks/issues/15)
+   * [OSU Rural Healthcare Innovation Weekend](https://www.eventbrite.com/e/rural-healthcare-innovation-weekend-tickets-18473665230) @ Flyloft, Nov 13-15
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
 2. 6:30pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
