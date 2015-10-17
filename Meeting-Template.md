@@ -11,3 +11,7 @@
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
 3. 7:45pm - 8pm: Leave to another venue
    * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
+
+**RSVP**:
+[Facebook]({facebook-event-url})
+[Google+]({gplus-event-url})
