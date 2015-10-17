@@ -1,6 +1,6 @@
 **RSVP**:
-[On Facebook](https://www.facebook.com/events/894987753872489/)
-[On Google+](https://plus.google.com/u/1/events/clft1g6imqag2qb31511qlib4a0?authkey=CJ_EgfmC-dqOHg)
+* [On Facebook](https://www.facebook.com/events/894987753872489/)
+* [On Google+](https://plus.google.com/u/1/events/clft1g6imqag2qb31511qlib4a0?authkey=CJ_EgfmC-dqOHg)
 
 **When**: Monday, October 19 @ 6pm
 
