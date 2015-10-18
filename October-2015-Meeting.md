@@ -13,6 +13,7 @@
    * Nov 3: [Thunderplains](http://thunderplainsconf.com/) @ OKC
      * Also Nov 3: Tulsa Hack Night @ Flyloft?
    * Nov 13-15: [OSU Rural Healthcare Innovation Weekend](https://www.eventbrite.com/e/rural-healthcare-innovation-weekend-tickets-18473665230) @ Flyloft
+   * Nov 14-15: TU ACM Hackathon @ TU
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
 2. 6:30pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
