@@ -14,6 +14,7 @@
      * Tomorrow, Tuesday @ 5pm - "Amazing Race" starts @ Chimera
      * Wednesday, 9am - noon - 1 Million Cups Mix-n-match @ TCC C4C
      * Thursday, 7pm - Maker Documentary @ Circle Cinema
+   * [Job Pact](http://www.jobpact.com/) announcement
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
 2. 6:30pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
