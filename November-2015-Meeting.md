@@ -1,6 +1,6 @@
 **RSVP**:
 * [Facebook](https://www.facebook.com/events/427674804094125/)
-* [Google+]({gplus-event-url})
+* [Google+](https://plus.google.com/u/1/events/c3mga43fn7jvvscevdbaeuk6jfg)
 
 **When**: Monday, November 16 @ 6pm
 
