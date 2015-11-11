@@ -15,7 +15,7 @@
      * Wednesday, 9am - noon - 1 Million Cups Mix-n-match @ TCC C4C
      * Thursday, 7pm - Maker Documentary @ Circle Cinema
    * December 1, 6pm @ Flyloft: Tulsa Hack Night
-   * December 8, 6pm @ OSU-Tulsa: Multi-User-Group Christmas Party
+   * December 8, 6pm @ OSU-Tulsa: [Multi-User-Group Christmas Party](https://www.eventbrite.com/e/2015-multi-user-group-christmas-party-tickets-19505712110)
      * **NO DECEMBER MEETING!**
    * [Job Pact](http://www.jobpact.com/) announcement
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
