@@ -7,6 +7,7 @@
 **Where**: [i2E Tulsa](http://www.i2e.org/wp-content/uploads/2012/02/tulsamap_2012.jpg), [618 E. 3rd Street](http://goo.gl/maps/6qtGG).
 
 **Agenda**:
+
 1. 4pm: Code for Tulsa Public Safety Hack Night begins
 2. 6pm - 6:30pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * http://tulsagew.com/
