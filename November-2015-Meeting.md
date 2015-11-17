@@ -15,6 +15,7 @@
      * Tomorrow, Tuesday @ 5pm - "Amazing Race" starts @ Chimera
      * Wednesday, 9am - noon - 1 Million Cups Mix-n-match @ TCC C4C
      * Thursday, 7pm - Maker Documentary @ Circle Cinema
+   * Raw Space Update
    * December 1, 6pm @ Flyloft: Tulsa Hack Night
    * December 8, 6pm @ OSU-Tulsa: [Multi-User-Group Christmas Party](https://www.eventbrite.com/e/2015-multi-user-group-christmas-party-tickets-19505712110)
      * **NO DECEMBER MEETING!**
