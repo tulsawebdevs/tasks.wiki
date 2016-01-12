@@ -1,5 +1,5 @@
 **RSVP**:
-* [Facebook]({facebook-event-url})
+* [Facebook](https://www.facebook.com/events/101402220241949/)
 * [Google+]({gplus-event-url})
 
 **When**: Monday, January 18 @ 6pm
