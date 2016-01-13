@@ -20,6 +20,7 @@
    * Presentation pitches
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=January%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * [Glam.js](https://github.com/glamjs/glam): ES6 WebGL engine built on stack.gl
    * Note: Do introductions in each break-out group
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=January%20Session:)
 3. 7:30pm: [Meta] meeting
