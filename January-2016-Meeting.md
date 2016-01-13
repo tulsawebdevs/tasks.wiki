@@ -25,6 +25,7 @@
 3. 7:30pm: [Meta] meeting
    * (Luke) [Online channel posting guidlines](https://www.facebook.com/groups/199713962534/permalink/10153524976017535/)
    * (Jeremy) Consolidate formats of Hack Night and Meetings?
+   * (Patrick) [Website IA, design, and layout](https://github.com/tulsawebdevs/tulsawebdevs.org/issues/28#issuecomment-171168235)
    * (Luke) [Techlahoma](http://techlahoma.org/)
 4. 8pm: Leave ... usually to another venue for more geeking out?
    * Typically ... ?
