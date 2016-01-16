@@ -15,18 +15,20 @@
    * Jan 22: [Co-working](http://www.meetup.com/Code-for-Tulsa/events/dxpfzgyvcbdc/)
    * Jan 26: [Monthly .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/227733337/)
    * Feb 2: Tulsa Hack Night
+   * March 5: [Tulsa CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
    * June 3: 200 OK, here at 36°N; more details coming soon
    * Techlahoma & Tulsa Web Devs - changes in the group, new small, short "Meta" meetings after talks
    * Presentation pitches
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=January%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Glam.js](https://github.com/glamjs/glam): ES6 WebGL engine built on stack.gl
+   * Intro to Ruby on Rails
    * Note: Do introductions in each break-out group
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=January%20Session:)
 3. 7:30pm: [Meta] meeting
    * (Luke) [Online channel posting guidlines](https://www.facebook.com/groups/199713962534/permalink/10153524976017535/)
    * (Jeremy) Consolidate formats of Hack Night and Meetings?
-   * (Patrick) [Website IA, design, and layout](https://github.com/tulsawebdevs/tulsawebdevs.org/issues/28#issuecomment-171168235)
+   * (Patrick) [Website update, IA, design, and layout](https://github.com/tulsawebdevs/tulsawebdevs.org/issues/28#issuecomment-171168235)
    * (Luke) [Techlahoma](http://techlahoma.org/)
-4. 8pm: Leave ... usually to another venue for more geeking out?
-   * Typically ... ?
+4. 8pm: Leave; usually to another venue for more geeking out?
+   * Typically ... ? Not sure where now that we're in Brady district
