@@ -14,7 +14,7 @@
    * Jan 20: [Nerdy Girls Tulsa Trivia Night](http://www.meetup.com/Nerdy-Girls-Tulsa/events/227947185/)
    * Jan 22: [Co-working](http://www.meetup.com/Code-for-Tulsa/events/dxpfzgyvcbdc/)
    * Jan 26: [Monthly .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/227733337/)
-   * Feb 2: Tulsa Hack Night
+   * Feb 2: [Tulsa Hack Night](http://www.meetup.com/Code-for-Tulsa/events/228139418/)
    * March 5: [Tulsa CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
    * June 3: 200 OK, here at 36°N; more details coming soon
    * Techlahoma & Tulsa Web Devs - changes in the group, new small, short "Meta" meetings after talks
