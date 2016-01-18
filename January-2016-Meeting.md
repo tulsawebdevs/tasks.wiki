@@ -4,7 +4,7 @@
 
 **When**: Monday, January 18 @ 6pm
 
-**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron](http://www.openstreetmap.org/#map=18/36.15926/-95.99457).
+**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), ([Parking](https://raw.githubusercontent.com/tulsawebdevs/tasks/master/images/36n_parking.jpg))
 
 **Agenda**:
 
