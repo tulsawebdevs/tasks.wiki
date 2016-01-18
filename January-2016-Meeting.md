@@ -15,9 +15,10 @@
    * Jan 22: [Co-working](http://www.meetup.com/Code-for-Tulsa/events/dxpfzgyvcbdc/)
    * Jan 26: [Monthly .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/227733337/)
    * Feb 2: [Tulsa Hack Night](http://www.meetup.com/Code-for-Tulsa/events/228139418/)
-   * March 5: [Tulsa CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
-   * June 3: 200 OK, here at 36°N; more details coming soon
-   * Techlahoma & Tulsa Web Devs - changes in the group, new small, short "Meta" meetings after talks
+   * Code for Tulsa Status Report
+     * March 5: [Tulsa CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
+   * June 3: [200 OK](http://200ok.us/), here at 36°N; more details coming soon
+   * [Techlahoma](http://techlahoma.org/) & Tulsa Web Devs - changes in the group; new small, short "Meta" meetings after talks
    * Presentation pitches
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=January%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
