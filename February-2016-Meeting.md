@@ -13,6 +13,6 @@
    * Note: Do introductions in each break-out group
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
 3. 7:30pm: [Meta] meeting
-   * (Luke) [Online channel posting guidlines](https://www.facebook.com/groups/199713962534/permalink/10153524976017535/)
+   * 
 3. 8pm: Leave to another venue
    * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
