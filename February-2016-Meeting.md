@@ -1,5 +1,5 @@
 **RSVP**:
-* [Eventbrite]({eventbrite-url})
+* [Eventbrite](https://www.eventbrite.com/e/february-meeting-tickets-21407753166)
 
 **When**: Monday, Feb 15 @ 6pm
 
@@ -8,10 +8,17 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
+   * Tue, Feb 16: [Techlahoma Board Meeting](http://www.meetup.com/Techlahoma-Foundation/events/227924769/)
+   * Tue, Feb 23: [Tulsa .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/228577425/)
+   * Wed, Feb 24: [Tulsa Data Science Meetup Datathon](http://www.meetup.com/Tulsa-Data-Science-Meetup/events/228459705/)
+   * Fri, Feb 26: [Tulsa WebDevs Coworking](https://www.eventbrite.com/e/tulsa-web-devs-coworking-tickets-21407561593)
+   * Fri, Feb 26: [The Mine: Designing Impact: A Workshop in Human-Centered Design](https://www.eventbrite.com/e/designing-impact-a-workshop-in-human-centered-design-tickets-21233744702)
+   * Tue, March 1: [Tulsa Hack Night]
+   * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
+   * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=February%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
+   * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=February%20Session:)
 3. 7:30pm: [Meta] meeting
    * 
 3. 8pm: Leave to another venue
