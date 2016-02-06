@@ -7,7 +7,8 @@
 
 **Agenda**:
 
-1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+1. 6:00pm - 6:10pm: Introductions (5s each; "Talk to me about ...")
+2. 6:10pm - 6:20pm: Eat, mingle, announcements & presentation pitches:
    * Tue, Feb 16: [Techlahoma Board Meeting](http://www.meetup.com/Techlahoma-Foundation/events/227924769/)
    * Tue, Feb 23: [Tulsa .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/228577425/)
    * Wed, Feb 24: [Tulsa Data Science Meetup Datathon](http://www.meetup.com/Tulsa-Data-Science-Meetup/events/228459705/)
@@ -16,10 +17,9 @@
    * Tue, March 1: [Tulsa Hack Night]
    * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=February%20Announcement:)
-2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
-   * Note: Do introductions in each break-out group
+3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=February%20Session:)
-3. 7:30pm: [Meta] meeting
-   * 
-3. 8pm: Leave to another venue
+4. 7:30pm: [Meta] meeting
+   * (Luke) Adding more Tulsa leaders to Techlahoma
+5. 8pm: Leave to another venue
    * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
