@@ -18,6 +18,7 @@
    * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=February%20Announcement:)
 3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * [Tactical](https://github.com/angular/tactical): a library for creating offline applications, Ian Riley
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=February%20Session:)
 4. 7:30pm: [Meta] meeting
    * (Luke) Adding more Tulsa leaders to Techlahoma
