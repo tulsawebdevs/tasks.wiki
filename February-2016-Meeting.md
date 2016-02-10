@@ -25,6 +25,7 @@
    * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
 3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tactical](https://github.com/angular/tactical): a library for creating offline applications, Ian Riley
+   * Word Press Overview & Local Installs, Cara Waken
 4. 7:30pm: [Meta] Group Leadership meeting
    * (Luke) Adding more Tulsa leaders to [Techlahoma](http://techlahoma.org/)
    * (Luke) [Techlahoma Memberships Levels](https://docs.google.com/spreadsheets/d/1xU0cRZMC0WdUaqiIF_c0QxkFQepfV8NQdZ3srV-qPZA/edit#gid=0)
