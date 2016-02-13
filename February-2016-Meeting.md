@@ -23,7 +23,7 @@
    * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
    * Tue, Mar 08: [Lean Coffee Lunch](http://www.meetup.com/TulsaAgilePractitioners/events/fbvcklyvfblb/)
    * Thurs, Mar 10: [Tulsa Tech Talks](http://www.meetup.com/TulsaAgilePractitioners/events/ccqhhlyvfbnb/)
-   * Call for volunteers to host speakers at 200OK conference.
+   * Call for volunteers to host speakers at [200OK](http://200ok.us/) conference.
 3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tactical](https://github.com/angular/tactical): a library for creating offline applications, Ian Riley
    * Word Press Overview & Local Installs, Cara Waken
