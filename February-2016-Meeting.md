@@ -15,14 +15,14 @@
 2. 6:10pm - 6:20pm: Eat, mingle, announcements & presentation pitches:
    * Tue, Feb 16: [Techlahoma Board Meeting](http://www.meetup.com/Techlahoma-Foundation/events/227924769/)
    * Tue, Feb 23: [Tulsa .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/228577425/)
-   * Tue, Mar 08: [Lean Coffee Lunch](http://www.meetup.com/TulsaAgilePractitioners/events/fbvcklyvfblb/)
-   * Tue, Mar 10: [Tulsa Tech Talks](http://www.meetup.com/TulsaAgilePractitioners/events/ccqhhlyvfbnb/)
    * Wed, Feb 24: [Tulsa Data Science Meetup Datathon](http://www.meetup.com/Tulsa-Data-Science-Meetup/events/228459705/)
    * Fri, Feb 26: [Tulsa WebDevs Coworking](https://www.eventbrite.com/e/tulsa-web-devs-coworking-tickets-21407561593)
    * Fri, Feb 26: [The Mine: Designing Impact: A Workshop in Human-Centered Design](https://www.eventbrite.com/e/designing-impact-a-workshop-in-human-centered-design-tickets-21233744702)
    * Tue, March 1: [OK Coders Applications](http://okcoders.com/apply/) are due
    * Tue, March 1: [Tulsa Hack Night]
    * Sat, March 5: [CodeAcross 2016](https://www.eventbrite.com/e/tulsa-codeacross-2016-tickets-20832074295)
+   * Tue, Mar 08: [Lean Coffee Lunch](http://www.meetup.com/TulsaAgilePractitioners/events/fbvcklyvfblb/)
+   * Tue, Mar 10: [Tulsa Tech Talks](http://www.meetup.com/TulsaAgilePractitioners/events/ccqhhlyvfbnb/)
    * Call for volunteers to host speakers at 200OK conference.
 3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tactical](https://github.com/angular/tactical): a library for creating offline applications, Ian Riley
