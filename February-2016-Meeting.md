@@ -14,6 +14,7 @@
 1. 6:00pm - 6:10pm: Introductions (5s each; "Talk to me about ...")
 2. 6:10pm - 6:20pm: Eat, mingle, announcements & presentation pitches:
    * Tue, Feb 16: [Techlahoma Board Meeting](http://www.meetup.com/Techlahoma-Foundation/events/227924769/)
+   * Mon, Feb 22: [WordPress Docs Meeting](https://make.wordpress.org/accessibility/2016/02/15/calling-a-meeting-for-the-documentation-group/)
    * Tue, Feb 23: [Tulsa .NET User Group Meeting](http://www.meetup.com/TulsaDevelopers-net/events/228577425/)
    * Wed, Feb 24: [Tulsa Data Science Meetup Datathon](http://www.meetup.com/Tulsa-Data-Science-Meetup/events/228459705/)
    * Fri, Feb 26: [Tulsa WebDevs Coworking](https://www.eventbrite.com/e/tulsa-web-devs-coworking-tickets-21407561593)
