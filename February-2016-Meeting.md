@@ -28,6 +28,7 @@
 3. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tactical](https://github.com/angular/tactical): a library for creating offline applications, Ian Riley
    * Word Press Overview & Local Installs, Cara Waken
+   * Code for Tulsa + Tulsa Data Science, Ben Harris
 4. 7:30pm: [Meta] Group Leadership meeting
    * (Luke) Adding more Tulsa leaders to [Techlahoma](http://techlahoma.org/)
    * (Luke) [Techlahoma Memberships Levels](https://docs.google.com/spreadsheets/d/1xU0cRZMC0WdUaqiIF_c0QxkFQepfV8NQdZ3srV-qPZA/edit#gid=0)
