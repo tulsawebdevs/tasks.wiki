@@ -1,5 +1,5 @@
 **RSVP**:
-* [Facebook]({facebook-event-url})
+* [Facebook](https://www.facebook.com/events/1557286124586939/)
 * [Google+]({gplus-event-url})
 
 **When**: Monday, March 21 @ 6pm
