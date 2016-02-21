@@ -1,6 +1,6 @@
 **RSVP**:
 * [Facebook](https://www.facebook.com/events/1557286124586939/)
-* [Google+]({gplus-event-url})
+* [Google+](https://plus.google.com/u/0/communities/105329276617610687480)
 
 **When**: Monday, March 21 @ 6pm
 
@@ -9,10 +9,10 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
+   * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=March%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
+   * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=March%20Session:)
 3. 7:30pm: [Meta] meeting
    * (Luke) Techlahoma Updates
 4. 8pm: Leave to another venue
