@@ -1,6 +1,5 @@
 **RSVP**:
-* [Facebook](https://www.facebook.com/events/1557286124586939/)
-* [Google+](https://plus.google.com/u/0/communities/105329276617610687480)
+* [Eventbrite](https://www.eventbrite.com/e/march-2016-meeting-tickets-21968008906)
 
 **When**: Monday, March 21 @ 6pm
 
