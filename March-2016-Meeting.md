@@ -8,7 +8,7 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * Wed, April 14th: [Tulsa Java](http://www.tulsajava.com/)
+   * Wed, April 13th: [Tulsa Java](http://www.tulsajava.com/)
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=March%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
