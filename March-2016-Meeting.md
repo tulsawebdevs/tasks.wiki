@@ -11,7 +11,9 @@
    * Wed, April 13th: [Tulsa Java](http://www.tulsajava.com/)
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=March%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
-   * Note: Do introductions in each break-out group
+   * TulsaPy Meetup
+   * Tulsa WordPress (?)
+   * Push API
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=March%20Session:)
 3. 7:30pm: [Meta] meeting
    * (Luke) Techlahoma Updates
