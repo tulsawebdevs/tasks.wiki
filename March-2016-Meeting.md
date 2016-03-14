@@ -8,7 +8,18 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+   * Wed, March 23: [1 Million Cups Tulsa](http://www.1millioncups.com/tulsa)
+   * Mon-Fri, Mar 28 - Apr 1: [Co.Week](http://www.36degreesnorth.co/coweek) = Free co-working @ 36°N & too may events to list them all
+   * CodeAcross Recap
+     * Moving systems to our new AWS account
+     * [Citygram Tulsa](https://www.citygram.org/tulsa) additions: Earthquares & Crime Dispatches
+     * Crow Creek updates
+     * [City Struggle Bus](http://city-struggle-bus.herokuapp.com/)
+   * Wed, March 30: [Tulsa Data Science Meetup](http://www.meetup.com/Tulsa-Data-Science-Meetup/)
+   * Tues, Apr 5: [Tulsa Hack Night]()
+   * Wed, Apr 6: [Nerdy Girls Tulsa: Shut up and Work]()
    * Wed, April 13th: [Tulsa Java](http://www.tulsajava.com/)
+   * Thu, April 14th: [TAP](http://www.meetup.com/TulsaAgilePractitioners/events/ccqhhlyvgbsb/) & Tulsa Tech Talks
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=March%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * TulsaPy Meetup
@@ -17,5 +28,6 @@
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=March%20Session:)
 3. 7:30pm: [Meta] meeting
    * (Luke) Techlahoma Updates
+   * 200 OK updates
 4. 8pm: Leave to another venue
    * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
