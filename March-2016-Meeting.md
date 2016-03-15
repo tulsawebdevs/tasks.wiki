@@ -10,6 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * Wed, March 23: [1 Million Cups Tulsa](http://www.1millioncups.com/tulsa)
    * Mon-Fri, Mar 28 - Apr 1: [Co.Week](http://www.36degreesnorth.co/coweek) = Free co-working @ 36°N & too may events to list them all
+     * Wed, March 30: [Civic Engagement, Innovation, and Technology OpenMine](https://www.eventbrite.com/e/civic-engagement-innovation-and-technology-openmine-tickets-22065634908)
    * CodeAcross Recap
      * Moving systems to our new AWS account
      * [Citygram Tulsa](https://www.citygram.org/tulsa) additions: Earthquares & Crime Dispatches
