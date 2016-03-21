@@ -17,6 +17,10 @@
      * Crow Creek updates
      * [City Struggle Bus](http://city-struggle-bus.herokuapp.com/)
    * Wed, March 30: [Tulsa Data Science Meetup](http://www.meetup.com/Tulsa-Data-Science-Meetup/)
+   * Sun, Apr 3: [200 OK Speaker Submissions due](http://speakers.200ok.us/)!!
+     * Thanks Tim for fixing the email!
+     * Please invite or [suggest your favorite speakers](https://github.com/techlahoma/200ok/issues) to submit!
+     * When we pick speakers, we'll be recruiting volunteers to help them
    * Tues, Apr 5: [Tulsa Hack Night]()
    * Wed, Apr 6: [Nerdy Girls Tulsa: Shut up and Work]()
    * Wed, April 13th: [Tulsa Java](http://www.tulsajava.com/)
