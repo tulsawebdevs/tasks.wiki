@@ -8,7 +8,8 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [36°N events](http://www.36degreesnorth.co/events/)
+   * [36°N events](http://www.36degreesnorth.co/events/) (Just sign up for their newsletter, really)
+   * VideoModify (36°N company) is [hiring for software engineer](https://tulsa.craigslist.org/sof/5529992011.html)
    * [200 OK](http://www.36degreesnorth.co/events/) Speaker Schedule is up!
    * Tues, Apr 26: [Tulsa .NET Developers](http://www.tulsadevelopers.net/default.aspx)
    * Wed, May 11th: [Tulsa Java](http://www.tulsajava.com/)
