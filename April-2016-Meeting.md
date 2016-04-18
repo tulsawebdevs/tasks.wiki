@@ -19,6 +19,8 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * WordPress Meetup
    * Redux Geek-out
+   * Setting up build servers
+   * TulsaPython
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=March%20Session:)
 3. 7:30pm: [Meta] meeting
    * 200 OK updates
