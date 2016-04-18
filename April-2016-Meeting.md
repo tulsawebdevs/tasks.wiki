@@ -13,6 +13,7 @@
    * [200 OK](http://200ok.us) Speaker Schedule is wrapping up!
    * Tues, Apr 26: [Tulsa .NET Developers](http://www.tulsadevelopers.net/default.aspx)
    * Wed, May 11th: [Tulsa Java](http://www.tulsajava.com/)
+   * Bringing back TulsaJS, thoughts and interest quick survey!
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=March%20Announcement:)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * WordPress Meetup
