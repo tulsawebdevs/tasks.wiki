@@ -14,6 +14,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * WordPress Meetup: Surviving a Major WordPress Update, James Bullis
    * TulsaJS: Getting Started with Angular 1.5 & Webpack
+   * The Scrumnundrum: the most popular agile framework is loved and also hated. Why is that? Let's decide.
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=March%20Session:)
 3. 7:30pm: [Meta] meeting
    * 200 OK updates
