@@ -14,7 +14,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * WordPress Meetup: Surviving a Major WordPress Update, James Bullis
    * TulsaJS: Getting Started with Angular 1.5 & Webpack
-   * The Scrumnundrum: the most popular agile framework is loved and also hated. Why is that? Let's decide.
+   * I'll give you a topic: Frequent, releasable software is the most important goal in modern development. Discuss...
    * [Edit this wiki to add your own session](https://github.com/tulsawebdevs/tasks/wiki/May-2016-Meeting/_edit)
 3. 7:30pm: [Meta] meeting
    * 200 OK updates
