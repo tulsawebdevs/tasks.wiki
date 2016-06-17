@@ -1,6 +1,5 @@
 **RSVP**:
-* [Facebook]({facebook-event-url})
-* [Google+]({gplus-event-url})
+* [Facebook](https://www.facebook.com/events/1098929476839553)
 
 **When**: Monday, June 20 @ 6pm
 
