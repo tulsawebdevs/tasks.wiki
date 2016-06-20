@@ -11,6 +11,15 @@
    * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title=June%20Announcement:)
 2. 6:30pm - 7:50pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
+   * Intro to CSP & codesy add-on for modifying
+   * Front-end dev framework setup - Foundation?
+   * How cool graphs are
+   * Scary JS tech that can track you
+   * Adobe Experience Design
+   * DevOps
+   * Docker
+   * Deis
+   * TWD Website Refactor
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title=June%20Session:)
 3. 8pm: Leave to another venue
    * Typically [Prarie Brewpub](https://www.openstreetmap.org/#map=18/36.15947/-95.99530)
