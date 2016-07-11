@@ -1,5 +1,6 @@
 **RSVP**:
-* [Facebook]()
+* [Facebook](https://www.facebook.com/events/251849091874113/)
+* [Google+](https://plus.google.com/u/0/events/c53chc9bs1q9h0mkupv00fhfds4)
 
 **When**: Monday, July 18 @ 6pm
 
