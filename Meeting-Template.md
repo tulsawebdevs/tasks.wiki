@@ -13,9 +13,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
-3. 7:30pm: [Meta] meeting
-   * (Luke) [Online channel posting guidlines](https://www.facebook.com/groups/199713962534/permalink/10153524976017535/)
-   * (Jeremy) Consolidate formats of Hack Night and Meetings?
-   * (Patrick) [Website update, IA, design, and layout](https://github.com/tulsawebdevs/tulsawebdevs.org/issues
-3. 8pm: Leave to another venue
-   * Typically [McNellie's](http://www.openstreetmap.org/way/250493824)
+4. 7:30pm: [Meta] meeting
+   * [File a GitHub issue to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Meta%20Item
+5. 8pm: Leave to another venue
+   * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
