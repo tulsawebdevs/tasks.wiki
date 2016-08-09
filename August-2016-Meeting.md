@@ -1,6 +1,6 @@
 **RSVP**:
-* [Facebook]({facebook-event-url})
-* [Google+]({gplus-event-url})
+* [Facebook](https://www.facebook.com/events/1046309615477078/)
+* [Google+](https://plus.google.com/u/0/events/c1rqqt1795jmev8fjqe0fp3f674?authkey=CPu8oqyg5ZDcbA)
 
 **When**: Monday, August 15 @ 6pm
 
