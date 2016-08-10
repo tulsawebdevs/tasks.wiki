@@ -13,6 +13,8 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * Unit Testing in .NET: Live coding demonstration showing how to get started from scratch on doing unit testing
+   * Scala talk by Darren
+   * Open source hardware talk by Johnathan
    * [Edit this page to add a session](https://github.com/tulsawebdevs/tasks/wiki/August-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/August-2016-Meeting/_edit)
