@@ -16,6 +16,7 @@
    * Aug 19-20 Fri-Sat: RailsBridge Tulsa here @ 36°N
      * Full, but maybe [join the waitlist](https://www.bridgetroll.org/events/267)?
    * Sep 8 Thurs: [TechAccess OK](https://www.ok.gov/abletech/IT_Accessibility/2016_Conference.html) in OKC
+   * Sep 22: [XPO Tulsa](http://xpotulsa.com/)
    * Nov 3-4 Thurs-Fri: [Thunder Plains in OKC](http://thunderplainsconf.com/)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
