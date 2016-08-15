@@ -11,7 +11,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/August-2016-Meeting/_edit)
    * [36°N Event Calendar](http://www.36degreesnorth.co/)
-     * Hack Night, Agile Practicioners, Tulsa Open Source Hardware, Tulsa JS, Tulsa Data Science
+     * Hack Night, Agile Practicioners, Tulsa Game Developers, Tulsa Open Source Hardware, Tulsa JS, Tulsa Data Science
        * Seriously, sign up for [36°N Email Updates](http://www.36degreesnorth.co/)
    * Aug 19-20 Fri-Sat: RailsBridge Tulsa here @ 36°N
      * Full, but maybe [join the waitlist](https://www.bridgetroll.org/events/267)?
