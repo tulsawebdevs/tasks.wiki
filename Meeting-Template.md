@@ -1,6 +1,7 @@
 **RSVP**:
 * [Facebook]({facebook-event-url})
 * [Google+]({gplus-event-url})
+* [Meetup (Code for Tulsa](http://www.meetup.com/Code-for-Tulsa/)
 
 **When**: Monday, {Month} {Date} @ 6pm
 
