@@ -10,7 +10,10 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * RailsBridge recap
+   * RailsBridge recap (Wassim, Beth, Tim, Josh?)
+   * [36°N Event Calendar](http://www.36degreesnorth.co/)
+     * Hack Night, Agile Practicioners, Tulsa Game Developers, Tulsa Open Source Hardware, Tulsa JS, Tulsa Data Science
+       * Seriously, sign up for [36°N Email Updates](http://www.36degreesnorth.co/)
    * Sep 22: [XPO Tulsa](http://xpotulsa.com/)
    * Nov 3-4: [Thunder Plains in OKC](http://thunderplainsconf.com/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
