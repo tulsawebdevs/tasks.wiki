@@ -10,11 +10,11 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [File a GitHub issue to add your own announcement](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;amp;title={Month}%20Announcement:)
+   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [File a GitHub issue to add your own session](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Session:)
+   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
-   * [File a GitHub issue to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/issues/new?labels=meetings&amp;title={Month}%20Meta%20Item
+   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 5. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
