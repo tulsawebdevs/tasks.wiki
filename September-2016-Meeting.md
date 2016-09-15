@@ -22,6 +22,7 @@
    * Crypto: 500 BC - Present, Luke Crouch
    * Python Coding Dojo, Ronald Timoshenko
    * Single Page Apps in Scala, Darren Gibson
+   * Rails Movie Night
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
