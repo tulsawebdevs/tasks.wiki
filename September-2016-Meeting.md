@@ -20,7 +20,6 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * Crypto: 500 BC - Present, Luke Crouch
-   * Python Coding Dojo, Ronald Timoshenko
    * Single Page Apps in Scala, Darren Gibson
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
