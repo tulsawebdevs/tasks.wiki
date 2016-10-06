@@ -1,1 +1,1 @@
-Welcome to the tasks wiki!
+Next Monthly Meetup: October 2016
