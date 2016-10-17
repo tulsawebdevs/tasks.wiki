@@ -17,8 +17,8 @@
      * Nov 1: Tulsa Hack Night
      * Nov 2: Nerdy Girls: Shut up and work
    * Oct 25: [Bartlesville User Group Meeting](https://www.eventbrite.com/e/monthly-bug-meeting-registration-28377128756?aff=erelexpmlt)
-   * Oct 25: Tulsa .NET: I’m a Development God and I know it! (Soft skills for the technically skilled)
-   * Nov 9: Tulsa Java: Micro-services
+   * Oct 25: [Tulsa .NET](https://www.meetup.com/TulsaDevelopers-net/): I’m a Development God and I know it! (Soft skills for the technically skilled)
+   * Nov 9: [Tulsa Java](http://www.meetup.com/Tulsa-Java-Developers-Group/): Micro-services
    * Nov 14-18: [Tulsa GEW](http://www.36degreesnorth.co/gew)
    * RailsBridge - Call for volunteers (Jan/Feb) - Wassim Metallaoui
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/October-2016-Meeting/_edit)
