@@ -8,6 +8,18 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+   * [36°N Calendar](http://www.36degreesnorth.co/calendar/)
+     * Oct 20: How to build a website Tulsa Tech workshop
+     * Oct 20: Tulsa Game Developers
+     * Oct 26: Tulsa Data Science
+     * Oct 27: How to build a website Tulsa Tech workshop
+     * Oct 27: Tulsa JS
+     * Nov 1: Tulsa Hack Night
+     * Nov 2: Nerdy Girls: Shut up and work
+   * Oct 25: [Bartlesville User Group Meeting](https://www.eventbrite.com/e/monthly-bug-meeting-registration-28377128756?aff=erelexpmlt)
+   * Oct 25: Tulsa .NET: I’m a Development God and I know it! (Soft skills for the technically skilled)
+   * Nov 9: Tulsa Java: Micro-services
+   * Nov 14-18: [Tulsa GEW](http://www.36degreesnorth.co/gew)
    * RailsBridge - Call for volunteers (Jan/Feb) - Wassim Metallaoui
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/October-2016-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
