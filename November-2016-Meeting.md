@@ -10,6 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
    * Techlahoma + TRSA Volunteers: [Volunteer form](https://goo.gl/forms/uDVIfFMgld51QrUo1)
+   * Techlahoma [meta] meeting @ 7:30 (in board room?)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
