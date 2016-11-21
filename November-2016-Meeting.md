@@ -13,6 +13,7 @@
    * Techlahoma [meta] meeting @ 7:30 (in board room?)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
+   * Tulsa Lambda Lounge: Programming with Burritos - Darren Gibson
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
