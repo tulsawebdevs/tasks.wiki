@@ -1,5 +1,5 @@
 **RSVP**:
-* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/234694356/)
+* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/234694366/)
 
 **When**: Monday, December 19 @ 6pm
 
@@ -8,12 +8,12 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
+   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
    * RailsBridge Tulsa - [railsbridgetulsa.org](http://railsbridgetulsa.org) - Wassim Metallaoui
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
+   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
-   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/November-2016-Meeting/_edit)
+   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 5. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
