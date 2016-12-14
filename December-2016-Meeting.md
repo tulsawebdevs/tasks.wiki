@@ -15,6 +15,7 @@
    * TulsaRB: Rails app with API
    * Code for Tulsa: Courtbot update/demo/launch
    * Digital Privacy lecture and/or workshop?
+   * TulsaPHP: Composer - Project Setup for Modern PHP / Welcome to TulsaPHP
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
