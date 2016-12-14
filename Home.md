@@ -1,1 +1,1 @@
-Next Monthly Meetup: October 2016
+Next Monthly Meetup: December 2016
