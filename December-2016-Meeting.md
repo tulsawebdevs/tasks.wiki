@@ -12,8 +12,12 @@
    * RailsBridge Tulsa - [railsbridgetulsa.org](http://railsbridgetulsa.org) - Wassim Metallaoui
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
+   * TulsaRB: Rails app with API
+   * Code for Tulsa: Courtbot update/demo/launch
+   * Digital Privacy lecture and/or workshop?
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
+   * Techlahoma Updates: 2017 Board, programs, etc.
 5. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
