@@ -17,6 +17,7 @@
    * Code for Tulsa: Courtbot update/demo/launch
    * TulsaPHP: Composer - Project Setup for Modern PHP / Welcome to TulsaPHP
    * TulsaPy: Debugging python with ipdb and ipython.
+   * Tulsa WordPress Meetup
    * Tulsa Lambda Lounge: Some kind of Greg magic?
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
