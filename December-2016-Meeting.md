@@ -13,7 +13,7 @@
    * The Mine Fellowship – [Coding Pipeline Developer Questionnaire](https://www.surveymonkey.com/r/coderpoll) 
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * TulsaRB: Rails app with API
+   * Tulsa.rb: Demo / write Rails app consuming an API (https://tulsarb-movies.herokuapp.com)
    * Code for Tulsa: Courtbot update/demo/launch
    * Digital Privacy lecture and/or workshop?
    * TulsaPHP: Composer - Project Setup for Modern PHP / Welcome to TulsaPHP
