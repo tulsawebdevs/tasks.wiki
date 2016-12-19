@@ -10,6 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
    * RailsBridge Tulsa - [railsbridgetulsa.org](http://railsbridgetulsa.org) - Wassim Metallaoui
+   * The Mine Fellowship – [Coding Pipeline Developer Questionnaire](https://www.surveymonkey.com/r/coderpoll) 
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * TulsaRB: Rails app with API
