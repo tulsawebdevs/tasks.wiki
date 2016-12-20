@@ -18,7 +18,7 @@
    * TulsaPHP: Composer - Project Setup for Modern PHP / Welcome to TulsaPHP
    * TulsaPy: Debugging python with ipdb and ipython.
    * Tulsa WordPress Meetup
-   * Tulsa Lambda Lounge: Some kind of Greg magic?
+   * Tulsa Lambda Lounge: [Some kind of Greg magic?](http://sessions.gregtatum.com/003/)
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/December-2016-Meeting/_edit)
