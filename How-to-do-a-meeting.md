@@ -22,8 +22,8 @@ Our meetings are on the 3rd Monday of every month at 36°N. For each one we need
     - We typically [order online or by phone from the Chick-fil-A](http://chick-fil-a.alohaorderonline.com/)
         - Pick-up time for 5:45pm
 2. Pick up drinks by 5:15pm
-    - A few 12-packs of soda
-    - A few 6-packs of beer
+    - ~4 12-packs of soda
+    - ~4 6-packs of beer
 
 ## Meeting agenda
 
