@@ -2,7 +2,7 @@ Our monthly meetings are the cornerstone of Tulsa Web Devs activities.
 
 ## Schedule
 
-Our meetings are on the 3rd Monday of every month at the i2E Tulsa office. For each one we need to:
+Our meetings are on the 3rd Monday of every month at 36°N. For each one we need to:
 
 ## Online artifacts (~5-10 minutes)
 
