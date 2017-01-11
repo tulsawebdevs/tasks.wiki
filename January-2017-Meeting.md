@@ -1,7 +1,5 @@
 **RSVP**:
-* [Facebook]({facebook-event-url})
-* [Google+]({gplus-event-url})
-* [Meetup (Code for Tulsa)](http://www.meetup.com/Code-for-Tulsa/)
+* [Meetup (Code for Tulsa)](http://www.meetup.com/tulsa-web-devs/)
 
 **When**: Monday, January 16 @ 6pm
 
