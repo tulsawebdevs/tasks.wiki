@@ -12,6 +12,8 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/January-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tulsa.rb](http://tulsarb.org) - Coding Interview Questions - FizzBuzz and Fibonacci in Ruby
+   * TulsaPHP -- Coding styles
+   * Code for Tulsa -- Courtbot WIP
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
