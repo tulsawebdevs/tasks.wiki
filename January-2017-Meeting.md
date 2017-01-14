@@ -9,6 +9,7 @@
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [RailsBridge Tulsa](http://railsbridgetulsa.org) - call for volunteers for the January 27/28th weekend event!
+   * [Tulsa Mobile Dev User Group](http://tulsamobiledev.com) - New group for mobile software dev; just had first meeting
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/January-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tulsa.rb](http://tulsarb.org) - Coding Interview Questions - FizzBuzz and Fibonacci in Ruby
