@@ -15,6 +15,7 @@
    * [Tulsa.rb](http://tulsarb.org) - Coding Interview Questions - FizzBuzz and Fibonacci in Ruby
    * TulsaPHP -- Coding styles
    * Code for Tulsa -- Courtbot WIP
+   * Tulsa Lambda Lounge -- TBD
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
