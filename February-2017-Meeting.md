@@ -11,6 +11,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): Tulsa Data Science, TulsaJS
    * March 2-4: [Connected Tulsa & Open Data Day Hackathon](https://www.eventbrite.com/e/open-data-day-2017-tickets-31006884426)!
    * ??: 200 OK!
+   * March 28th: Tulsa Lambda Lunch! -- [What is Functional Programming and Why Should You Care?](https://www.meetup.com/Tulsa-Lambda-Lunch/events/237513419/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
