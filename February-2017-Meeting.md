@@ -19,7 +19,8 @@
    * Mozilla Developer Roadshow!
      * Josh Mize: Open Infrastructure
      * Luke Crouch: Top 5 Web Security Warnings & Errors we see from Firefox and how to fix them
-     * Greg Tatum: WebGL - Beyond the DOM 
+     * Greg Tatum: WebGL - Beyond the DOM
+     * Yury Delendik: WebAssembly
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/February-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/February-2017-Meeting/_edit)
