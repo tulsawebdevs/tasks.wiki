@@ -1,5 +1,5 @@
 **RSVP**:
-* [Meetup](http://www.meetup.com/tulsa-web-devs/)
+* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/237008323/)
 
 **When**: Monday, February 20 @ 6pm
 
