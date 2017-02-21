@@ -11,6 +11,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/)
    * March 2-4: [Connected Tulsa & Open Data Day Hackathon](https://www.eventbrite.com/e/open-data-day-2017-tickets-31006884426)!
    * March 8: [Tulsa Java Developers Group](https://www.meetup.com/Tulsa-Java-Developers-Group)
+   * March 23-24: [BSidesOK](http://bsidesok.com/)
    * March 28th: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch)! -- [What is Functional Programming and Why Should You Care?](https://www.meetup.com/Tulsa-Lambda-Lunch/events/237513419/)
    * June 2 (or 16): 200 OK!
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2017-Meeting/_edit)
