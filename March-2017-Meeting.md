@@ -21,8 +21,7 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/March-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tulsa Ruby](https://www.meetup.com/tulsarb/events/236784184/) - Test Driven Development with Ruby on Rails - Tim 
-   * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/events/235780474/) - PHP & Docker
-Morgan
+   * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/events/235780474/) - PHP & Docker - James
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/March-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
