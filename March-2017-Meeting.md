@@ -9,6 +9,7 @@
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/)
+   * Today: Hi Tara - thanks for bringing food!
    * March 23: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * March 23-24: [BSidesOK](http://bsidesok.com/)
    * March 23: [Tulsa Tech: How do I build a website?](http://www.36degreesnorth.co/events/2017/2/16/how-to-build-a-website-part-1-where-do-i-even-start)
