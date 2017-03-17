@@ -13,6 +13,7 @@
    * March 23: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * March 23-24: [BSidesOK](http://bsidesok.com/)
    * March 23: [Tulsa Tech: How do I build a website?](http://www.36degreesnorth.co/events/2017/2/16/how-to-build-a-website-part-1-where-do-i-even-start)
+   * March 25: EcoFest 2017 at [TCC](http://www.tulsacc.edu/about-us/news-and-events/events/ecofest-2017) The event will feature a "Repair Café." Katie Plohocky would like to invite any TulsaWebDevs to sign up to volunteer to teach visitors how to do simple repairs for their tech, and/or around their home.
    * March 27: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * March 28: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch)! -- [What is Functional Programming and Why Should You Care?](https://www.meetup.com/Tulsa-Lambda-Lunch/events/237513419/)
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
