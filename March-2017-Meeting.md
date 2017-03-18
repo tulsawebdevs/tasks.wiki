@@ -19,6 +19,7 @@
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
    * June 2: 200 OK!
      * [Call for Papers](https://cfp.200ok.us/events/200ok)! Let's see some local speakers!
+   * April 17: Need our next announcer for this Meetup!
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/March-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Tulsa Ruby](https://www.meetup.com/tulsarb/events/236784184/) - Test Driven Development with Ruby on Rails - Tim 
