@@ -21,6 +21,7 @@
      * [Call for Papers](https://cfp.200ok.us/events/200ok)! Let's see some local speakers!
    * April 17: Need our next announcer for this Meetup!
    * Tulsa Mine Fellowship Code Hub Application – [http://bit.ly/CodeHubApp](http://bit.ly/CodeHubApp)
+   * [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
    * Lightning talk: Brittany Berwanger
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/March-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
