@@ -24,6 +24,7 @@
    * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/)
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/)
    * Google Developer Group Tulsa: ?
+   * Django roundtable, have questions? We may have answers.
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/April-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
