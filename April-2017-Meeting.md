@@ -11,7 +11,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/)
    * Today: Hi Robin - thanks for bringing food!
    * April 24: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
-   * April 25: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
+   * April 25: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/): [Intro to Elixir](https://www.meetup.com/Tulsa-Lambda-Lunch/events/237535956/)
    * April 26: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * May 15: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/): Carpool?
