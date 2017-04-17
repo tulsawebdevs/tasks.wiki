@@ -26,7 +26,7 @@
    * [Tulsa Ruby](https://www.meetup.com/tulsarb/)
    * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/)
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/)
-   * Google Developer Group Tulsa: ?
+   * Google Developer Group Tulsa: Google Prediction API - First Impressions (For the Machine Learning Noob)
    * Django roundtable, have questions? We may have answers.
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/April-2017-Meeting/_edit)
