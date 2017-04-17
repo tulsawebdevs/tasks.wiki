@@ -13,10 +13,13 @@
    * April 24: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * April 25: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/): [Intro to Elixir](https://www.meetup.com/Tulsa-Lambda-Lunch/events/237535956/)
    * April 26: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
+   * May 10?: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * May 15: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
-   * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/): Carpool?
+   * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
+     * Luke is speaking - anyone want to carpool with me?
    * June 2: 200 OK!
      * We are picking the speakers tonight!
+     * Looking for (local) sponsors: tell your employers!
    * June 13-14: [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/April-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
