@@ -14,6 +14,7 @@
    * May 24: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
      * Luke is speaking, but also leaving early for ...
+   * May 18: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
    * June 2: 200 OK!
      * Early-bird tickets sold out; [get your regular tickets](http://200ok.us/) before they sell out too!
    * June 14: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
