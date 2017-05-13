@@ -27,7 +27,6 @@
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/)?
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/)
      * discuss our goals and plans
-   * Google Developer Group Tulsa: ?
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
