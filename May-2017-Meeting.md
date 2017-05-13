@@ -10,7 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/)
    * May 22: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
-   * May 23: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
+   * May 30: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/): [Intro to Scala](https://www.meetup.com/Tulsa-Lambda-Lunch/events/239681608/)
    * May 24: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
      * Luke is speaking, but also leaving early for ...
