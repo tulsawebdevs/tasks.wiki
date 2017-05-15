@@ -29,6 +29,7 @@
    * Lightning Talks! (Add yourself here)
      * Greg Tatum: Rust
      * Luke Crouch: Make sure your site works in Tor
+     * Diane Cooper: Git workflow process diagram
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
