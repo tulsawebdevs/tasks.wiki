@@ -29,7 +29,7 @@
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/)
      * discuss our goals and plans
    * Lightning Talks! (Add yourself here)
-     * Greg Tatum: Rust
+     * Josh Mize: [Mozilla Global Sprint](https://mzl.la/mozsprint)
      * Luke Crouch: Make sure your site works in Tor
      * Diane Cooper: Git workflow process diagram
    * Note: Do introductions in each break-out group
