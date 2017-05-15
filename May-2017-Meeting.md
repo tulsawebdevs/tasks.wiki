@@ -32,6 +32,7 @@
      * Josh Mize: [Mozilla Global Sprint](https://mzl.la/mozsprint)
      * Luke Crouch: Make sure your site works in Tor
      * Diane Cooper: Git workflow process diagram
+     * Darren Gibson: Thoughts on [Doobie](https://github.com/tpolecat/doobie)
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
