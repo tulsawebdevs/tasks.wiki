@@ -21,6 +21,7 @@
    * June 14: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * June 16-17: [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
    * June 19: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
+   * Learn To Code - Call for Volunteers!
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/)?
