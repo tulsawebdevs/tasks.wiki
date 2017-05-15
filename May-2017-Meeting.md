@@ -9,8 +9,9 @@
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/)
+   * May 17: [Free Coworking Day](http://www.36degreesnorth.co/events/2017/5/17/free-coworking-day) @ 36°N!
    * May 18: [NWA Tech Fest 2017](http://nwatechfest.com/)
-     * Luke is speaking, but also leaving early for ...
+     * Luke is going early morning, but also leaving early for ...
    * May 18: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
    * May 22: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * May 24: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
