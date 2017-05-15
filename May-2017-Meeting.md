@@ -23,11 +23,12 @@
    * June 19: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
-   * [Tulsa Ruby](https://www.meetup.com/tulsarb/)?
-   * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/)?
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/)?
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/)
      * discuss our goals and plans
+   * Lightning Talks! (Add yourself here)
+     * Greg Tatum: Rust
+     * Luke Crouch: Make sure your site works in Tor
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
