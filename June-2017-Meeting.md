@@ -12,6 +12,7 @@
    * [Techlahoma "Meetup Gator"](https://kacollins.github.io/meetupgator/)!
    * June 2: 200 OK report!
    * June 16-17: [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
+   * June 19: Thank you Techlahoma for food! [donate.techlahoma.org](https://donate.techlahoma.org/) to help pay for food and all of Techlahoma's programs!
    * June 21: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
@@ -19,7 +20,6 @@
    * July 12: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * July 17: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * July __: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
-   * Luke: [donate.techlahoma.org](https://donate.techlahoma.org/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
