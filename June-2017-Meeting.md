@@ -1,0 +1,32 @@
+**RSVP**:
+* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/239696762/)
+
+**When**: Monday, June 19 @ 6pm
+
+**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking)
+
+**Agenda**:
+
+1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+   * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
+   * June 2: 200 OK report!
+   * June 16-17: [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
+   * June 19: Thank you Tara & TEKsystems for tonight's food!
+   * June 21: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
+   * July __: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
+   * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
+   * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
+   * June 27: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
+   * July 12: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
+   * July 17: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
+   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
+2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * Note: Do introductions in each break-out group
+   * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/): ?
+   * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): ?
+   * [Tulsa Ruby](http://www.meetup.com/tulsarb/): ?
+   * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/): ?
+   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
+4. 7:30pm: [Meta] meeting
+   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
+5. 8pm: Bye-bye
