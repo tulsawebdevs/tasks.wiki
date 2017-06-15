@@ -23,10 +23,9 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/): ?
+   * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/): Carlos & John: Planning session
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): ?
    * [Tulsa Ruby](http://www.meetup.com/tulsarb/): ?
-   * [Tulsa PHP](https://www.meetup.com/Tulsa-PHP/): ?
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
