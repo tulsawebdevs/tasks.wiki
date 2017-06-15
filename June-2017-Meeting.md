@@ -23,6 +23,7 @@
    * July __: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
    * Sep 8-9(?): DjangoGirls workshop maybe?
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
+   * Clifton: Local/state campaign finance data project pitch
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
