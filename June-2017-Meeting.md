@@ -20,6 +20,7 @@
    * June 27: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
    * July 12: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * July 17: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
+   * July 22: [Fayetteville, AR WordCamp Wordpress Conference] (https://2017.fayetteville.wordcamp.org/): $20 anyone interested in Carpooling??
    * July __: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
    * Sep 8-9(?): DjangoGirls workshop maybe?
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
