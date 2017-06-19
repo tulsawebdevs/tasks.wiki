@@ -19,6 +19,7 @@
    * June 21: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
+   * June 29: [Microsoft Azure](https://OakTreeStaffing.com)
    * June 30: [ThunderPlains CFP](https://cfp.techlahoma.org/events/thunderplains-2017) closes - submit your talks!
    * June 27: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
    * July 12: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
