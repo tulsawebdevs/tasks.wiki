@@ -32,6 +32,7 @@
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): ?
    * [Tulsa Ruby](http://www.meetup.com/tulsarb/): ?
    * Solving Engineering Problems Using Theology: Jonathan Bartlett
+   * Programming Rust: Greg Tatum
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
