@@ -27,7 +27,7 @@
    * July __: [Tech on Tap - Tulsa](https://www.meetup.com/RHTTech-on-Tap/)
    * Sep 8-9(?): DjangoGirls workshop maybe?
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
-   * Paul: [Tulsa Mobile Devs Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/) starting up
+   * Suzy: [Tulsa Mobile Devs Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/) starting up
    * [Tulsa UX Usergroup Starting Up](http://tulsaux.com)
    * Blixa: Tulsa Streaming project
    * Clifton: Local/state campaign finance data project pitch
@@ -35,7 +35,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/): Carlos & John: Planning session
-   * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): ?
+   * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): Paul Tutty
    * [Tulsa Ruby](http://www.meetup.com/tulsarb/): Getting Started with APIs in Rails 5
    * Solving Engineering Problems Using Theology: Jonathan Bartlett
    * Programming Rust: Greg Tatum
