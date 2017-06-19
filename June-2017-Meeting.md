@@ -17,6 +17,7 @@
      * [donate.techlahoma.org](https://donate.techlahoma.org/)
      * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * June 21: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
+   * June 22: TulsaJS
    * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * June 29: [OakTree Staffing: Microsoft Azure](https://OakTreeStaffing.com)
