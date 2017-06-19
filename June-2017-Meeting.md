@@ -12,7 +12,10 @@
    * [Techlahoma "Meetup Gator"](https://kacollins.github.io/meetupgator/)!
    * June 2: 200 OK report!
    * June 16-17: [RailsBridge Tulsa](http://www.railsbridgetulsa.org) - Intro to Web Dev with Rails for Women
-   * June 19: Thank you Techlahoma for food! [donate.techlahoma.org](https://donate.techlahoma.org/) and [techlahoma.org/store](https://www.techlahoma.org/store) to help pay for food and all of Techlahoma's programs!
+   * June 19: Thank you Techlahoma for food!
+     * Want to help pay for meetup food & drinks (~$5-10/attendee), and other Techlahoma programs?
+     * [donate.techlahoma.org](https://donate.techlahoma.org/)
+     * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * June 21: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
