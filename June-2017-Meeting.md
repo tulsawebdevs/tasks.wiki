@@ -20,8 +20,8 @@
    * June 26: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * June 28: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * June 29: [OakTree Staffing: Microsoft Azure](https://OakTreeStaffing.com)
-   * June 30: [ThunderPlains CFP](https://cfp.techlahoma.org/events/thunderplains-2017) closes - submit your talks!
    * June 27: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
+   * June 30: [ThunderPlains CFP](https://cfp.techlahoma.org/events/thunderplains-2017) closes - submit your talks!
    * July 12: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * July 17: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * July 22: [Fayetteville, AR WordCamp Wordpress Conference](https://2017.fayetteville.wordcamp.org/): $20 anyone interested in Carpooling??
