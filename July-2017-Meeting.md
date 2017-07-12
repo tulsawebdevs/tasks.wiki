@@ -15,13 +15,16 @@
      * [donate.techlahoma.org](https://donate.techlahoma.org/)
      * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * July 19: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
+   * July 19 (6pm-8pm): [Coding Dojo Open House](https://www.meetup.com/Coding-Dojo-Tulsa/events/241180008/)
    * July 21: Regional Brigade Meetup. Jennifer Pahlka visit to Tulsa.
+   * July 22: [Coding Dojo: Build Pac-Man!](https://www.meetup.com/Coding-Dojo-Tulsa/events/241180917/)
    * July 24: [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/)
    * July 24: [ThunderPlains CFP](https://cfp.techlahoma.org/events/thunderplains-2017) closes - submit your talks!
    * July 26: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * July 25: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
    * Aug 1: Hack Night
    * Aug 9: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
+   * Aug 16: [Coding Dojo Launch Party](https://www.meetup.com/Coding-Dojo-Tulsa/events/241183741/)
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * Sep 8-9(?): DjangoGirls workshop maybe?
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
