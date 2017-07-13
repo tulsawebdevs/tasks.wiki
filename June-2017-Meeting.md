@@ -37,6 +37,7 @@
    * Clifton: Local/state campaign finance data project pitch
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * [Tulsa.rb](http://tulsarb.org) - Ruby on Rails API - Part 2 - Wassim
    * Note: Do introductions in each break-out group
    * [Code for Tulsa](https://www.meetup.com/Code-for-Tulsa/): Carlos & John: Planning session
    * [Tulsa Mobile Development Meetup](https://www.meetup.com/Tulsa-Mobile-Development-Meetup/): The varying ways to develop mobile apps in 2017: Patrick Kurz
