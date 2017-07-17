@@ -23,7 +23,7 @@
    * July 26: [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/)
    * July 25: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/)
    * Aug 1: Hack Night
-   * Aug 8 (6pm-8pm): [Tulsa UX Monthly Meetup](https://www.meetup.com/Tulsa-UX-User-Group/)
+   * Aug 8 (6pm-8pm): [Tulsa UX Monthly Meetup](https://docs.google.com/presentation/d/1XsuG7fTQKDtgAfCjK20ENTyNMBTUu1L9Av20oDfaW8k/edit?usp=sharing)
    * Aug 9: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * Aug 16: [Coding Dojo Launch Party](https://www.meetup.com/Coding-Dojo-Tulsa/events/241183741/)
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
