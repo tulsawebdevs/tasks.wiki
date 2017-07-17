@@ -38,7 +38,7 @@
    * Note: Do introductions in each break-out group
    * Code walk Webextension with AWS Lambda API (John Dungan)
    * Tulsa Stream Team (Blixa Morgan)
-   * How to give a talk on React at the last minute (Patrick Forringer)
+   * How to give a talk on React and Redux at the last minute (Patrick Forringer)
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/June-2017-Meeting/_edit)
