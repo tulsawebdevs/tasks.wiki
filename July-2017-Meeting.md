@@ -28,6 +28,8 @@
      * Mozilla will be presenting!
    * Aug 9: [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
    * Aug 16: [Coding Dojo Launch Party](https://www.meetup.com/Coding-Dojo-Tulsa/events/241183741/)
+   * Aug 17: Coding Dojos Algo Class, Hardesty Library, 5:30pm-8:30pm
+   * Aug 19: Coding Dojos Algo Class, Central Library, 1:00pm-4:00pm
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * Sep 8-9(?): DjangoGirls workshop maybe?
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
