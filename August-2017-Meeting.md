@@ -16,6 +16,7 @@
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * Sep 5: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
+   * Sep 12: [Tulsa UX Monthly Meetup](https://www.meetup.com/Tulsa-UX-User-Group/events/241142120/)
    * Sep 20: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * Oct 6-7: [Django Girls](https://djangogirls.org/tulsa/) at Tulsa Library!
    * Nov 3: Save the date for [ThunderPlains](http://2017.thunderplainsconf.com/)!
