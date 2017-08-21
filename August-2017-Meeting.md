@@ -27,6 +27,7 @@
    * Note: Do introductions in each break-out group
    * OK Coders Presentations
    * Jonathan Bartlett - Building Scalable Web Applications in the Cloud
+   * Jon Holley - Why Fiddler is better than Charles especially for Webdevs
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/August-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/August-2017-Meeting/_edit)
