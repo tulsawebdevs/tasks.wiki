@@ -15,8 +15,9 @@
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * Aug 26: [Tulsa Maker Faire](http://tulsa.makerfaire.com) (Free event - several webdevs have booths)
-   * Sep 5: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
+   * Aug 29: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/events/242302766/): Managing Immutable Data Structures with Lenses
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
+   * Sep 5: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Sep 12: [Tulsa UX Monthly Meetup](https://www.meetup.com/Tulsa-UX-User-Group/events/241142120/)
    * Sep 20: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * Oct 6-7: [Django Girls](https://djangogirls.org/tulsa/) at Tulsa Library!
