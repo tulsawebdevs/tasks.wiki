@@ -14,6 +14,7 @@
      * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
+   * Aug 26: [Tulsa Maker Faire](http://tulsa.makerfaire.com) (Free event - several webdevs have booths)
    * Sep 5: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Aug 21: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * Sep 12: [Tulsa UX Monthly Meetup](https://www.meetup.com/Tulsa-UX-User-Group/events/241142120/)
