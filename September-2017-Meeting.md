@@ -17,6 +17,7 @@
    * Oct 3: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Oct 6: [Tech Talk: the Dark Web](http://events.tulsalibrary.org/event/287540) at Tulsa Library
    * Oct 6-7: [Django Girls](https://djangogirls.org/tulsa/) at Tulsa Library!
+   * Oct 10: [Tulsa UX Meetup](https://www.meetup.com/Tulsa-UX-User-Group/events/243286548/) @ 36°N (Every 2nd Tuesday)
    * Oct 16: [Tulsa Web Devs Meetup](https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * Oct 18: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * Nov 3: Get your tickets for [ThunderPlains](http://2017.thunderplainsconf.com/)!
