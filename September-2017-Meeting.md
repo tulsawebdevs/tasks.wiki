@@ -16,6 +16,7 @@
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
      * Diana Varnes is here to present the disaster-relief work she helped out with, for for Code for America during hurricane Irma
      * Nancy Moran and Gary Allison are here from [Ready for 100](http://www.sierraclub.org/ready-for-100) and would like to present an idea for measuring Tulsa's carbon footprint
+   * Sep 20: [TOSH](https://www.meetup.com/Tulsa-Open-Source-Hardware-Meetup/events/243211527/) at New Medio - getting a presentation on Quantum Dots including actual quantum dots to see
    * Oct 3: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Oct 6: [Tech Talk: the Dark Web](http://events.tulsalibrary.org/event/287540) at Tulsa Library
    * Oct 6-7: [Django Girls](https://djangogirls.org/tulsa/) at Tulsa Library!
