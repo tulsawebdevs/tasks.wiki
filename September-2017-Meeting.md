@@ -30,6 +30,7 @@ http://www.cell.com/joule/pdf/S2542-4351(17)30012-0.pdf) (PDF) demonstrates how 
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Quantum Flow: Making the Web Faster - Firefox Quantum, Greg Tatum
    * Amazon HQ2 in OK: What can the tech community do to support the effort, Nathan Phelps
+   * Ready for 100 Break-out
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/September-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/September-2017-Meeting/_edit)
