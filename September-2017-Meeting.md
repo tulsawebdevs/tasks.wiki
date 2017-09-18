@@ -10,7 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/): [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/)
    * [Techlahoma "Meetup Gator"](https://kacollins.github.io/meetupgator/): [Muskogee Web Dev & Design](https://www.meetup.com/Muskogee-Web-Dev-Design/), [Bartlesville User Group](https://www.meetup.com/Bartlesville-User-Group/), [Tulsa Java](https://www.meetup.com/Tulsa-Java-Developers-Group/)
-   * Sept. 18: Thank you ___ for food!
+   * Sept. 18: Thank you Mozilla for food!
      * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
