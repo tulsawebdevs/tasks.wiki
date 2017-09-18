@@ -28,7 +28,6 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/September-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Quantum Flow: How Firefox 57 makes the web faster, Greg Tatum
-   * Awesome Accessibility: Inclusive Design for your Web Apps and Sites, Trisha Salas
    * Amazon HQ2 in OK: What can the tech community do to support the effort, Nathan Phelps
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/September-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
