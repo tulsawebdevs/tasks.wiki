@@ -15,7 +15,8 @@
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
      * Diana Varnes is here to present the disaster-relief work she helped out with, for for Code for America during hurricane Irma
-     * Nancy Moran and Gary Allison are here from [Ready for 100](http://www.sierraclub.org/ready-for-100) and would like to present an idea for measuring Tulsa's carbon footprint
+     * Apajarita Banajaree, Ph.D and Gary Allison are here from [Ready for 100](http://www.sierraclub.org/ready-for-100) and would like to present an idea for measuring Tulsa's carbon footprint.  FYI: Academic journal [Joule](
+http://www.cell.com/joule/pdf/S2542-4351(17)30012-0.pdf) (PDF) demonstrates how 139 nations can with current and emerging technologies become 100% renewable economies by 2050.
    * Sep 20: [Tulsa Open Source Hardware](https://www.meetup.com/Tulsa-Open-Source-Hardware-Meetup/events/243211527/) at New Medio - TU student presenting on Quantum Dots including actual quantum dots to see
    * Oct 3: [Hack Night](https://www.meetup.com/Tulsa-Web-Devs/events/240869035/)
    * Oct 6: [Tech Talk: the Dark Web](http://events.tulsalibrary.org/event/287540) at Tulsa Library
