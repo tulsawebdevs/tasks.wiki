@@ -15,9 +15,11 @@
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
    * [Django Girls](https://djangogirls.org/tulsa/) Recap
+   * Oct 17: [Tulsa UX Organizer Meeting](https://tulsaux.com) – Help plan and shape the Tulsa UX group. Please email Maxx Crawford at hello@tulasux.com or Slack for more information.
    * Oct 18: [Free Coworking Day](http://www.36degreesnorth.co/events/) @ 36°N! (Every 3rd Wednesday)
    * Nov 3: Get your tickets for [ThunderPlains](http://2017.thunderplainsconf.com/)!
      * Greg Tatum and Luke Crouch are speaking!
+   * Nov 14: [Tulsa UX Monthly Meetup](https://www.meetup.com/Tulsa-UX-User-Group/events/244057221/) at 36&deg;N @ 6pm (Every 2nd Tuesday) 
    * Nov 20: [Tulsa Web Devs Meetup]?(https://www.meetup.com/Tulsa-Web-Devs/): who wants to do announcements?
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/October-2017-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
