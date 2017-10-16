@@ -25,6 +25,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Privacy & Security in Firefox Quantum (57)
    * GDG Tulsa - Google Cloud Functions
+   * (Maybe?) Django break-out session; Coding Dojo started their Django material, and Django Girls may be around
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/October-2017-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/October-2017-Meeting/_edit)
