@@ -16,6 +16,7 @@
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
+   * design + data event planning - Carlos Moreno, Brittany Berwanger, Aaron Bean. 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
