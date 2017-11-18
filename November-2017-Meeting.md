@@ -10,6 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your eventgoing needs.
    * design + data: Criminal Justice.  Dec. 9th, 9am at 36°N. ~15 seats left so please RSVP ASAP.
+   * Happy Holidays!  Please note: no Dec. 18th Tulsawebdevs meeting, but we will be attending Tech on Tap's [Techmas on Tap](https://www.meetup.com/RHTTech-on-Tap/events/243578611/), at Marshall Brewery, 618 S. Wheeling Ave. Dec. 14th at 5:30pm.  Bring an unwrapped toy for the Salvation Army Toy Drive.
    * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
