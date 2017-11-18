@@ -1,14 +1,18 @@
 **RSVP**:
 * [Meetup](https://www.meetup.com/Tulsa-Web-Devs/)
 
-**When**: Monday, {Month} {Date} @ 6pm
+**When**: Monday, November 20 @ 6pm
 
 **Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking)
 
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
+   * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your eventgoing needs.
+   * design + data: Criminal Justice.  Dec. 9th, 9am at 36°N. ~15 seats left so please RSVP ASAP.
+   * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
+       * [donate.techlahoma.org](https://donate.techlahoma.org/)
+       * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
