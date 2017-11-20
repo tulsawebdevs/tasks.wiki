@@ -12,6 +12,7 @@
    * design + data: Criminal Justice.  Dec. 9th, 9am at 36°N. ~15 seats left so please RSVP ASAP.
      * Dec. 5th @ Hack Night: Google Hangout with the Center for Investigative Reporting.
    * Happy Holidays!  Please note: no Dec. 18th Tulsawebdevs meeting, but we will be attending Tech on Tap's [Techmas on Tap](https://www.meetup.com/RHTTech-on-Tap/events/243578611/), at Marshall Brewery, 618 S. Wheeling Ave. Dec. 14th at 5:30pm.  Bring an unwrapped toy for the Salvation Army Toy Drive.
+   * Jan. 6: Privacy Lab @ Central Library, 10am-1pm (@iamliterate if you're interested in helping)
    * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
        * [donate.techlahoma.org](https://donate.techlahoma.org/)
        * [techlahoma.org/store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)
