@@ -19,6 +19,7 @@
    * Note: Do introductions in each break-out group
    * design + data event planning - Carlos Moreno, Brittany Berwanger, Aaron Bean. 
    * Ruby: Enumerable Tricks - Tim Morgan
+   * Hardware (TOSH): Vaguely International Phones, or, The Future Needs Burners -- Dante Blando
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
