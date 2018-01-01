@@ -7,7 +7,7 @@
 
 **Agenda**:
 
-1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
+1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (2 minutes each):
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
