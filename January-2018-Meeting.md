@@ -24,8 +24,10 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * Lightning Talks!
+   * Lightning Talks (5-minutes max)!
      * SafeBrowsing, Luke Crouch
+     * GraphQL, John Dungan
+     * Intro to ML, Yahya Lazrak
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
