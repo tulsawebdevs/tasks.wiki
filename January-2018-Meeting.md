@@ -28,6 +28,7 @@
      * SafeBrowsing, Luke Crouch
      * GraphQL, John Dungan
      * Intro to ML, Yahya Lazrak
+     * Using Keras Models in your browser with WebGL, Grant Williams
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
