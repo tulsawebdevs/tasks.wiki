@@ -1,1 +1,1 @@
-Next Monthly Meetup: [November 2017](https://github.com/tulsawebdevs/tasks/wiki/November-2017-Meeting)
+Next Monthly Meetup: [January 2018](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting)
