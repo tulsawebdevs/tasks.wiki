@@ -20,7 +20,6 @@
    * Jan 27: [RailsBridge Tulsa](http://railsbridgetulsa.org)
    * Feb 2: [Brown Bag Lunch - University of Tulsa MS in Cyber Security Professional Track](https://www.eventbrite.com/e/brown-bag-lunch-university-of-tulsa-ms-in-cyber-security-professional-track-tickets-41471989838)
    * [200 OK](http://200ok.us/) update: Save the date for May 18, and the CFP is open! Submit your talks! Always looking for sponsors - ask your company about sponsoring!
-   * 
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
