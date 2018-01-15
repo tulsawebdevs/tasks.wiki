@@ -17,7 +17,7 @@
        * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
    * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
-   * Jan 27: [RailsBridge Tulsa](https://www.bridgetroll.org/events/377)
+   * Jan 27: [RailsBridge Tulsa](http://railsbridgetulsa.org)
    * Feb 2: [Brown Bag Lunch - University of Tulsa MS in Cyber Security Professional Track](https://www.eventbrite.com/e/brown-bag-lunch-university-of-tulsa-ms-in-cyber-security-professional-track-tickets-41471989838)
    * [200 OK](http://200ok.us/) update: Save the date for May 18, and the CFP is open! Submit your talks! Always looking for sponsors - ask your company about sponsoring!
    * 
