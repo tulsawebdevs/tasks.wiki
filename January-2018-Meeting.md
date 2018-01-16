@@ -30,6 +30,8 @@
      * Intro to ML, Yahya Lazrak
      * Rebuilding uTulsa.edu by Trisha Salas
      * Using Keras Models in your browser with WebGL, Grant Williams
+     * OSCN web scraper in Python by Carlos Moreno
+     * Mapping Summer Meals Sites by Richard Comeau
    * RailsBridge Volunteer Training - anyone here?
 * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
