@@ -18,11 +18,12 @@
    * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
    * [200 OK](http://200ok.us/) update: Save the date for May 18, and the CFP is open! Submit your talks! Always looking for sponsors - ask your company about sponsoring!
-   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/Februar-2018-Meeting/_edit)
+   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * Tulsa.rb - GraphQL
    * Note: Do introductions in each break-out group
-* [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
+* [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/February-2018-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
-   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/January-2018-Meeting/_edit)
+   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/February-2018-Meeting/_edit)
 5. 8pm: Leave 
    * (optional of course) If you want to continue conversations, [Prairie Brewpub](http://prairiepub.com/) (beer) and [Chimera](http://chimeratulsa.com/) (coffee, tea) are right by 36°N
