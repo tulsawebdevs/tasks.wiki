@@ -19,6 +19,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
    * [200 OK](http://200ok.us/) update: Save the date for May 18, and the CFP is open! Submit your talks! Always looking for sponsors - ask your company about sponsoring!
    * [Tulsa Open Source Hardware](https://www.meetup.com/Tulsa-Open-Source-Hardware-Meetup/events/247746019/) - TOSH will be doing a session with one of the developers of Hastlayer, a tool which converts C# code to VHDL for programming FPGA chips.
+* [Code for Tulsa](https://github.com/codefortulsa) - is hosting an [Open Data Day](http://opendataday.org/#what) event on March 3rd at the Bridge. Learn more about civic tech projects to get involved with this year. Please RSVP [here](https://www.eventbrite.com/e/tulsa-open-data-day-tickets-42770267020), as space in the room is limited, and we will want to get a headcount for providing breakfast and coffee.
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Tulsa.rb - GraphQL
