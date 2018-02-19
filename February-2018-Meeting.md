@@ -24,6 +24,7 @@ Tonight's meetup is sponsored by Axosoft GitKraken! Thanks Axosoft!
      * Sponsorships slots are almost out - tell your employers!
      * We are finalizing our list of talks tonight
      * March 5: Early bird tickets go on sale!
+   * [Tulsa UX March Meeting](https://www.meetup.com/Tulsa-UX-User-Group/events/247946101/?_cookie-check=5OUpoJxMpkMu0O8R) - Tuesday, March 13th at 36ºN at 6pm. This month will be lightning talks, so if you are interested in giving a 5-10 talk about anything UX related, please submit at [https://tulsaux.com/lightning](https://tulsaux.com/lightning)!
    * [Tulsa Open Source Hardware](https://www.meetup.com/Tulsa-Open-Source-Hardware-Meetup/events/247746019/) - TOSH will be doing a session with one of the developers of Hastlayer, a tool which converts C# code to VHDL for programming FPGA chips.
    * [Code for Tulsa](https://github.com/codefortulsa) - is hosting an [Open Data Day](http://opendataday.org/#what) event on March 3rd at the Bridge. Learn more about civic tech projects to get involved with this year. Please RSVP [here](https://www.eventbrite.com/e/tulsa-open-data-day-tickets-42770267020), as space in the room is limited, and we will want to get a headcount for providing breakfast and coffee.
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2018-Meeting/_edit)
