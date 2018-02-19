@@ -6,6 +6,8 @@
 **Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking)
 
 **Agenda**:
+[![Axosoft Gitkraken logo](https://www.gitkraken.com/downloads/brand-assets/gitkraken-logo-light-hz.png)](https://www.youtube.com/watch?v=ZKkMwTeAij4)
+Tonight's meetup is sponsored by Axosoft GitKraken! Thanks Axosoft!
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (2 minutes each):
    * Thanks for joining us today. We're here thanks to sponsors (like [Axosoft GitKraken](https://www.gitkraken.com/features#get-started)!), volunteers, speakers, and Techlahoma. What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on 33 groups, 2 conferences, and sponsors free local events. We do all this to support the grassroots tech community of Oklahoma. Learn more at techlahoma.org
