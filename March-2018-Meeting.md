@@ -18,6 +18,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
    * March 23: 12pm @ Tulsa Library: [Tech Talk: 2-Factor Authentication](http://events.tulsalibrary.org/event/613002)
      * Plus a quick Firefox Security user research session!
+   * March 23-24: [Django Girls Tulsa](https://djangogirls.org/tulsa/) - thank you coaches! We have over 40 women signed up.
    * April 11-13: 8am - 5pm @ Glenpool Conference Center: [BSides OK](https://www.bsidesok.com/)
    * May 18: 9am - 5pm @ Tulsa Library: [200 OK](http://200ok.us/)
      * Early bird tickets are on sale!
