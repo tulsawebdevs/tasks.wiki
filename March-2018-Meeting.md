@@ -26,6 +26,6 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-* [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
+   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
 5. 8pm: Leave 
    * (optional of course) If you want to continue conversations, [Prairie Brewpub](http://prairiepub.com/) (alcohol) and [Chimera](http://chimeratulsa.com/) (coffee, tea) are right by 36°N
