@@ -27,7 +27,7 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * REPEAT TALK: "Top" 5 Security Errors we see in Firefox and how to fix them
-   * Docker Bartlesville/Tulsa: Demo running GUI apps in a container.  First official Docker meetup so we'll spend time planning our future.
+   * DOCKER Bartlesville/Tulsa: Demo running GUI apps in a container.  First official Docker meetup so we'll spend time planning our future.
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
 5. 8pm: Leave 
