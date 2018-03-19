@@ -29,6 +29,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * REPEAT TALK: "Top" 5 Security Errors we see in Firefox and how to fix them
    * DOCKER Bartlesville/Tulsa: Demo running GUI apps in a container.  First official Docker meetup so we'll spend time planning our future.
+   * [Tulsa.rb](http://tulsarb.org) - Deploying Applications to DigitalOcean with Dokku - Wassim
    * Note: Do introductions in each break-out group
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/March-2018-Meeting/_edit)
 5. 8pm: Leave 
