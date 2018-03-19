@@ -19,7 +19,7 @@
    * March 23: 12pm @ Tulsa Library: [Tech Talk: 2-Factor Authentication](http://events.tulsalibrary.org/event/613002)
      * Plus a quick Firefox Security user research session!
    * March 23-24: [Django Girls Tulsa](https://djangogirls.org/tulsa/) - thank you coaches! We have over 40 women signed up.
-   * April 10: [Tulsa UX April Meeting](https://www.meetup.com/Tulsa-UX-User-Group/events/248731807/) - 36&deg;N at 6pm. This month Tulsa UX will be screening the documentary "Objectified" this meetup. *Objectified is a feature-length documentary about our complex relationship with manufactured objects and, by extension, the people who design them. [Watch the trailer.](https://www.youtube.com/watch?v=4SS_wwUG8pw)*
+   * April 10: [Tulsa UX April Meeting](https://www.meetup.com/Tulsa-UX-User-Group/events/248731807/) - 36&deg;N at 6pm. This month Tulsa UX will be screening the documentary "Objectified". *Objectified is a feature-length documentary about our complex relationship with manufactured objects and, by extension, the people who design them. [Watch the trailer.](https://www.youtube.com/watch?v=4SS_wwUG8pw)*
    * April 11-13: 8am - 5pm @ Glenpool Conference Center: [BSides OK](https://www.bsidesok.com/)
    * April 28: 10am - 2pm @ 36°N: HACK FOR FOOD!: Code for Tulsa + Codesy + Hunger Free Oklahoma Hack Day. Help launch the [Summer Meals Site](https://summer-meals.herokuapp.com/)! If you're interested in attending, please [RSVP Here](https://www.eventbrite.com/e/summer-meals-sites-map-launch-tickets-44238408270) so that we know how many lunches to provide.
    * May 18: 9am - 5pm @ Tulsa Library: [200 OK](http://200ok.us/)
