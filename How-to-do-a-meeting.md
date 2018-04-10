@@ -23,7 +23,6 @@ Our meetings are on the 3rd Monday of every month at 36°N. For each one we need
         - Pick-up time for 5:45pm
 2. Pick up drinks by 5:15pm
     - ~4 12-packs of soda
-    - ~4 6-packs of beer
 
 ## Meeting agenda
 
