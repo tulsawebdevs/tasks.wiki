@@ -23,8 +23,7 @@
    * April 28: 10am - 2pm @ 36°N: HACK FOR FOOD!: Code for Tulsa + Codesy + Hunger Free Oklahoma Hack Day. Help launch the [Summer Meals Site](https://summer-meals.herokuapp.com/)! If you're interested in attending, please [RSVP Here](https://www.eventbrite.com/e/summer-meals-sites-map-launch-tickets-44238408270) so that we know how many lunches to provide.
    * May 5: 10am - 3pm @ Tulsa Library: [Privacy Workshop](http://events.tulsalibrary.org/event/735201)
    * May 18: 9am - 5pm @ Tulsa Library: [200 OK](http://200ok.us/)
-     * Early bird tickets are on sale!
-     * Group/company tickets are available! Use "GROUP2018" for $25/ea. on orders of 2+
+     * Group/company tickets are available! Use "GROUP2018" $25 off each ticket of orders of 2+
      * Sponsorships slots are almost out - tell your employers!
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/April-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
