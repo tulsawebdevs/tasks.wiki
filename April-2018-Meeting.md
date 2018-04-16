@@ -19,6 +19,7 @@
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
    * Recap March 23-24: [Django Girls Tulsa](https://djangogirls.org/tulsa/) - thank you coaches! We have over 40 women signed up.
    * Recap April 11-13: 8am - 5pm @ Glenpool Conference Center: [BSides OK](https://www.bsidesok.com/)
+   * April 24 (Tuesday) 11:30am-12:30pm @ 36°N: Tulsa Lambda Lunch: [Scheme - a Minimalist Approach to Languages and Metalanguages](https://www.meetup.com/Tulsa-Lambda-Lunch/events/249848493/)
    * April 28: 10am - 2pm @ 36°N: HACK FOR FOOD!: Code for Tulsa + Codesy + Hunger Free Oklahoma Hack Day. Help launch the [Summer Meals Site](https://summer-meals.herokuapp.com/)! If you're interested in attending, please [RSVP Here](https://www.eventbrite.com/e/summer-meals-sites-map-launch-tickets-44238408270) so that we know how many lunches to provide.
    * May 18: 9am - 5pm @ Tulsa Library: [200 OK](http://200ok.us/)
      * Early bird tickets are on sale!
