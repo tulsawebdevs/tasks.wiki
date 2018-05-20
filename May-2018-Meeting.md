@@ -27,9 +27,10 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/May-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * LIGHTNING TALKS! Add your 5 minute talk by [editing this page](https://github.com/tulsawebdevs/tasks/wiki/May-2018-Meeting/_edit)
-   * hash range queries for simple, privacy-protecting data-sharing. Luke Crouch
-   * Configuring your Django projects for different environments. Patrick Forringer ( Django Q&A also included! )
-   * How might we give a lightning talk about prepping for one's first design sprint? Brendan Hill
+      - hash range queries for simple, privacy-protecting data-sharing. Luke Crouch
+      - How might we give a lightning talk about prepping for one's first design sprint? Brendan Hill
+      - Codesy: The math. Kendall Werts
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2018-Meeting/_edit)
+      - Configuring your Django projects for different environments. Patrick Forringer ( Django Q&A also included! )
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
