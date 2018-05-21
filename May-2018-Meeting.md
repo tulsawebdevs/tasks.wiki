@@ -31,7 +31,8 @@
       - hash range queries for simple, privacy-protecting data-sharing. Luke Crouch
       - How might we give a lightning talk about prepping for one's first design sprint? Brendan Hill
       - Codesy: The math. Kendall Werts
-      - What the Function? Small Steps towards Reasonable Code
+      - What the Function? Small Steps towards Reasonable Code; Darren Gibson
+      - SEO; William Nozak
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2018-Meeting/_edit)
       - Configuring your Django projects for different environments. Patrick Forringer ( Django Q&A also included! )
 3. 8pm: Leave to another venue
