@@ -8,7 +8,7 @@
 **Agenda**:
 
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * Thanks for joining us today. We're here thanks to sponsors, volunteers, speakers, and Techlahoma. What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on over 30 monthly meetups, 2 annual conferences, and sponsors free local events. We do all this to support the grassroots tech community of Oklahoma. Learn more at techlahoma.org and help out:
+   * Thanks for joining us today. We're here thanks to sponsors, volunteers, speakers, and Techlahoma. What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on over 30 monthly meetups, 2 annual conferences, and sponsors free local events. _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT 00?**_ We do all this to support the grassroots tech community of Oklahoma. Learn more at techlahoma.org and help out:
      * Check out [all the Techlahoma meetups](https://kacollins.github.io/meetupgator/)
      * Volunteer to speak!
      * Help pay for meetup food & drinks (~$5-10/attendee) and other Techlahoma programs!
