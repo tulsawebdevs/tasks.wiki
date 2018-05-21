@@ -37,5 +37,6 @@
       - SEO; William Nozak
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/May-2018-Meeting/_edit)
       - Configuring your Django projects for different environments. Patrick Forringer ( Django Q&A also included! )
+      - More about Design Sprints if y'all are hungry for it. Brendan Hill
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
