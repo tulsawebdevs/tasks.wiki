@@ -21,6 +21,7 @@
    * June 21, 28, July 12, 19: Tulsa Tech [How to build a website & drive traffic to grow your small business](http://www.36degreesnorth.co/events/2017/9/12/how-to-build-a-website-a-website-where-do-i-even-start-aw35j)
    * June 20: This Wednesday Free Coworking Day @ 36°N
    * June 22/23: [RailsBridge Tulsa](http://railsbridgetulsa.org) - Free intro to web development, for Women. @ 36°N
+   * July 10: [Tulsa UX July Meetup](https://tulsaux.com/) / 36°N at 6pm 
    * July 16: First Tulsa [OWASP](https://www.owasp.org/index.php/Main_Page) meeting
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
    * [Summer Meals Map](http://meals4kidsok.org/) Update. We need more help (issues on [Github](https://github.com/codefortulsa/food4thought/issues))! ...and there's still money available via [Codesy](https://www.codesy.io/).
@@ -33,6 +34,7 @@
    * Tulsa.rb: Ruby & Rails Introduction Talk, Nestor Custio
    * Code for Muskogee: Statewide Courtbot
    * Django Talk: 
+   * Tulsa UX: Midwest UX Host City Application Work Session 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
