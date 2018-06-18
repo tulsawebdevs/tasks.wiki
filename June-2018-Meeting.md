@@ -20,7 +20,7 @@
    * [ThunderPlains 2018](https://2018.thunderplainsconf.com/) CFP and Sponsorship prospectus!
    * June 21, 28, July 12, 19: Tulsa Tech [How to build a website & drive traffic to grow your small business](http://www.36degreesnorth.co/events/2017/9/12/how-to-build-a-website-a-website-where-do-i-even-start-aw35j)
    * June 20: This Wednesday Free Coworking Day @ 36°N
-   * June 22/23: [RailsBridge Tulsa](http://railsbridgetulsa.org) - Free intro to web development, for Women. @ 36°N
+   * June 22/23: [RailsBridge Tulsa](http://railsbridgetulsa.org) - Free intro to web development, for Women. @ Central Library
    * July 10: [Tulsa UX July Meetup](https://tulsaux.com/) / 36°N at 6pm 
    * July 16: First Tulsa [OWASP](https://www.owasp.org/index.php/Main_Page) meeting
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
