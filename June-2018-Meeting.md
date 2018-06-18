@@ -23,6 +23,11 @@
    * June 22/23: [RailsBridge Tulsa](http://railsbridgetulsa.org) - Free intro to web development, for Women. @ 36°N
    * July 16: First Tulsa [OWASP](https://www.owasp.org/index.php/Main_Page) meeting
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
+   * [Summer Meals Map](http://meals4kidsok.org/) Update. We need more help (issues on [Github](https://github.com/codefortulsa/food4thought/issues))! ...and there's still money available via [Codesy](https://www.codesy.io/).
+   * [Tulsa Advocates for the Protection of Children](http://www.tapchelps.org/). Visiting their office at noon on July 5th to talk about creating a resource directory (map?) for children in the foster care system. Contact Carlos Moreno for more details, etc.
+   * Courtbot: Code for Muskogee is working to build out the system so that it can be available statewide.
+   * Jill Webb: Scraping OSCN data using Python. Why this is needed. If you would like to help, check out the work done so far, [here](https://github.com/chimchim237/oscn-scrape).
+   * Nathan Pickard, Tulsa Permaculture. Creating the Tulsa Ecosystem Database. Nathan is developing a [tool](https://public.tableau.com/profile/tulsa.analytics#!/vizhome/TULSAECOSYSTEMDATABASE/Story1) to help us find native plants to attract native beneficial predator insects, birds, mammals, etc to create more well rounded ecosystems for our gardens and communities.
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Tulsa.rb: Ruby & Rails Introduction Talk, Nestor Custio
