@@ -34,7 +34,8 @@
    * Tulsa.rb: Ruby & Rails Introduction Talk, Nestor Custio
    * Code for Muskogee: Statewide Courtbot
    * Django Talk: 
-   * Tulsa UX: Midwest UX Host City Application Work Session 
+   * Tulsa UX: Midwest UX Host City Application Work Session  
+   * Tulsa Broadcast: Setting up user-group streaming pages and basics of streaming.
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
