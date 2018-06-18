@@ -31,6 +31,7 @@
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Tulsa.rb: Ruby & Rails Introduction Talk, Nestor Custio
+   * Code for Muskogee: Statewide Courtbot
    * Django Talk: 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
