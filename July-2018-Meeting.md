@@ -25,6 +25,7 @@
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
+   * Progressive Web Apps, [Carson McKinstry](https://twitter.com/CarsonMckinstry)
    * Tulsa.rb:
    * Code for Tulsa:
    * Django Talk: 
