@@ -25,11 +25,9 @@
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
-   * Tulsa.rb: Ruby & Rails Introduction Talk, Nestor Custio
-   * Code for Muskogee: Statewide Courtbot
+   * Tulsa.rb:
+   * Code for Tulsa:
    * Django Talk: 
-   * Tulsa UX: Midwest UX Host City Application Work Session  
-   * Tulsa Broadcast: Setting up user-group streaming pages and basics of streaming.
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
