@@ -27,7 +27,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Progressive Web Apps, [Carson McKinstry](https://twitter.com/CarsonMckinstry)
    * Tulsa.rb:
-   * Code for Tulsa:
+   * Code for Tulsa: Learn how to contribute to [OSCN research](https://github.com/codefortulsa/oscn-query)
    * Django Talk: 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
