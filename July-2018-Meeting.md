@@ -20,7 +20,7 @@
    * [ThunderPlains 2018](https://2018.thunderplainsconf.com/) CFP and Sponsorship prospectus!
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
    * July 20-21: [Django Girls Tulsa](https://djangogirls.org/tulsa/)
-   * August 3: [Bitcoin & Cryptocurrency Technologies at Tulsa Library]()
+   * August 3: [Bitcoin & Cryptocurrency Technologies at Tulsa Library](http://events.tulsalibrary.org/event/923317)
    * August 4: [She Codes OKC Django Workshop](http://django-okc.techlahoma.org/)
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
