@@ -28,7 +28,7 @@
    * Progressive Web Apps, [Carson McKinstry](https://twitter.com/CarsonMckinstry)
    * Tulsa.rb:
    * Code for Tulsa: Learn how to contribute to [OSCN research](https://github.com/codefortulsa/oscn-query)
-   * Django Talk: 
+   * Django Talk: python + Django Install-fest (for Django Girls Tulsa)
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
