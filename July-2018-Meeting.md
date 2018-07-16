@@ -24,6 +24,7 @@
    * July 31: [Tulsa Lambda Lunch: Concurrency with Erlang - The actor model with Grant Williams](https://www.meetup.com/Tulsa-Lambda-Lunch/events/252097604/)
    * August 3: [Bitcoin & Cryptocurrency Technologies at Tulsa Library](http://events.tulsalibrary.org/event/923317)
    * August 4: [She Codes OKC Django Workshop](http://django-okc.techlahoma.org/)
+   * August 14: [Tulsa UX Monthly Meeting](https://www.meetup.com/Tulsa-UX-User-Group/events/252658019/) at 36&deg;N
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
