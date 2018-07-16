@@ -21,6 +21,7 @@
    * July 18: Tulsa Open Source Hardware - discussing Bluetooth Low Energy protocol and implementation
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
    * July 20-21: [Django Girls Tulsa](https://djangogirls.org/tulsa/)
+   * July 31: [Tulsa Lambda Lunch: Concurrency with Erlang - The actor model with Grant Williams](https://www.meetup.com/Tulsa-Lambda-Lunch/events/252097604/)
    * August 3: [Bitcoin & Cryptocurrency Technologies at Tulsa Library](http://events.tulsalibrary.org/event/923317)
    * August 4: [She Codes OKC Django Workshop](http://django-okc.techlahoma.org/)
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
