@@ -18,6 +18,7 @@
    * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
    * [ThunderPlains 2018](https://2018.thunderplainsconf.com/) CFP and Sponsorship prospectus!
+   * July 18: Tulsa Open Source Hardware - discussing Bluetooth Low Energy protocol and implementation
    * July 20: [Tulsa Tech Fest](http://techfests.com/Tulsa/2018/default.aspx)
    * July 20-21: [Django Girls Tulsa](https://djangogirls.org/tulsa/)
    * August 3: [Bitcoin & Cryptocurrency Technologies at Tulsa Library](http://events.tulsalibrary.org/event/923317)
