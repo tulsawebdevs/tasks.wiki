@@ -25,9 +25,12 @@
      * Nov 1
      * Open for sponsors!
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
+   * Sept 11: [Tulsa UX September Meetup](https://tulsaux.com) – Ryan Hulseberg, Lead Product Designer, University of Oklahoma. 6pm @ 36&deg;
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Code for Tulsa: [OSCN research](https://github.com/codefortulsa/oscn-query) and Courtbot
+   * UX + App Building 101 Group Discussion
+     * Group discussion about what it takes to build an app, and how to ensure UX is baked in throughout the process. Share success/failure stories about app building in a group setting. 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/June-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
