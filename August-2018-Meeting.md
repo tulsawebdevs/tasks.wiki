@@ -25,6 +25,7 @@
      * Nov 1
      * Open for sponsors!
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
+   * August 28: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/events/253922888/) - "F[_] it All": A higher order of reasoning with Darren Gibson
    * Sept 11: [Tulsa UX September Meetup](https://tulsaux.com) – Ryan Hulseberg, Lead Product Designer, University of Oklahoma. 6pm @ 36&deg;
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/August-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
