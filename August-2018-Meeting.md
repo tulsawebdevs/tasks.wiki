@@ -25,6 +25,7 @@
      * Nov 1
      * Open for sponsors!
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
+   * August 24: [Code for Tulsa: Criminal Justice Summit](https://www.eventbrite.com/e/code-for-tulsa-criminal-justice-summit-tickets-48620830212) - 9am-1pm @ the Central Library. Lunch will be provided. If you are a developer, you don't have to RSVP. Luke Crouch & John Dungan will lead breakout sessions about making improvements to Courtbot, as well as examining OSCN data using Jupyter Notebooks.
    * August 28: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/events/253922888/) - "F[_] it All": A higher order of reasoning with Darren Gibson
    * Sept 11: [Tulsa UX September Meetup](https://tulsaux.com) – Ryan Hulseberg, Lead Product Designer, University of Oklahoma. 6pm @ 36&deg;
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/August-2018-Meeting/_edit)
