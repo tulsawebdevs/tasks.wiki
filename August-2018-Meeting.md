@@ -35,6 +35,7 @@
    * Code for Tulsa: [OSCN research](https://github.com/codefortulsa/oscn-query) and Courtbot
    * UX + App Building 101 Group Discussion
      * Group discussion about what it takes to build an app, and how to ensure UX is baked in throughout the process. Share success/failure stories about app building in a group setting. 
+   * The M.e.t. recycling app -- what open-source projects could it use that help other civic needs?
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/August-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
