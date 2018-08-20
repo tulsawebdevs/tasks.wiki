@@ -29,7 +29,7 @@
    * August 25th: 5pm - 7pm @ Lambrusco'z: Quid Pro Code - Celia
    * August 28: [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/events/253922888/) - "F[_] it All": A higher order of reasoning with Darren Gibson
    * Sept 11: [Tulsa UX September Meetup](https://tulsaux.com) – Ryan Hulseberg, Lead Product Designer, University of Oklahoma. 6pm @ 36&deg;
-   * Sept 14: [Tech Talk - Machine Learning] 12pm @ Central Library
+   * Sept 14: [Tech Talk - Machine Learning](http://events.tulsalibrary.org/event/998889) 12pm @ Central Library
    * Oct 10: 12pm @ 36*N: OWASP Tulsa - Nathan
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/August-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
