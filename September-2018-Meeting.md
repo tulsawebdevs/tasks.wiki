@@ -1,5 +1,5 @@
 **RSVP**:
-* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/)
+* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/sjqstpyxmbwb/)
 
 **When**: Monday, September 17th @ 6pm
 
