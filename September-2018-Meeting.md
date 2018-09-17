@@ -26,6 +26,9 @@
      * Nov 1
      * Open for sponsors!
    * Oct 10: 12pm @ 36*N: [OWASP](https://www.owasp.org/index.php/Main_Page) Tulsa
+   * **City of Tulsa: "One Tulsa" project.** Volunteers needed to help create a tool that can be used to analyze news headlines that refer to specific parts of the city ("north Tulsa," "west Tulsa," etc.). The goal is to make recommendations to local news outlets & help change unrealistic negative perceptions based on reporting & news headline search results. Reach out on Techlahoma Slack (#code-for-tulsa channel) if interested in helping.
+   * **Tulsa Advocates for the Protection of Children (TAPC)** Interested in working on an [OpenReferral](https://openreferral.org/open-referral-in-oklahoma/) based directory for foster families? Reach out on Techlahoma Slack (#code-for-tulsa channel) if interested in helping.
+
    * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/September-2018-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
