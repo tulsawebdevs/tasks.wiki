@@ -34,6 +34,7 @@
    * Note: Do introductions in each break-out group
    * Tulsa Systems: Intro to OpenBSD
    * Tulsa Lambda: [Lets Learn Purescript!](https://www.meetup.com/Tulsa-Lambda-Lunch/events/254743265/)
+   * Code for Tulsa: Tulsa Voter Guide. Tulsa League of Women Voters, Tulsa County Election Board, Voting is Power, Oklahoma Watch... Lots of resources but not cohesion. Let's gather everything in to one convenient place! 
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/September-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/September-Meeting/_edit)
