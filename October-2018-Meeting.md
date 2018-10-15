@@ -3,7 +3,7 @@
 
 **When**: Monday, October 15th @ 6pm
 
-**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking)
+**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking), [YouTube](https://www.youtube.com/watch?v=oRUeI4DYXGQ)
 
 **Agenda**:
 
