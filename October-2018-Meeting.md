@@ -21,6 +21,7 @@
        * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
    * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
+   * October 30th: Tulsa Lambda Lunch: [Learn FP by comparing Python and Erlang solutions with Grant William](https://www.meetup.com/Tulsa-Lambda-Lunch/events/255184402/)
    * November 1: [ThunderPlains 2018](https://2018.thunderplainsconf.com/)
      * Nov 1
      * Open for sponsors!
