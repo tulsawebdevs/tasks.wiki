@@ -28,7 +28,7 @@
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * A programmer has no name: becoming fluent in building successful software, Ryan LaBouve
-   * Tulsa Lambda: [Lets Learn Purescript!](https://www.meetup.com/Tulsa-Lambda-Lunch/events/254743265/)
+   * Tulsa Lambda: [Lets Learn Purescript!](https://www.meetup.com/Tulsa-Lambda-Lunch/events/254803606/)
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/October-2018-Meeting/_edit)
 4. 7:30pm: [Meta] meeting
    * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/October-2018-Meeting/_edit)
