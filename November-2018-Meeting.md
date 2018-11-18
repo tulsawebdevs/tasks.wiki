@@ -30,6 +30,7 @@
    * CSS Grids & Flexbox, Myke Bates (from Springfield!)
    * Code for Tulsa: OSCN Scraper in R
    * Tulsa Lambda: Lets Learn Purescript!
+   * Tulsa Computer Systems: Monitoring Systems with Netdata and Elasticsearch
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/November-2018-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
