@@ -17,6 +17,7 @@
        * Amazon Smile
        * Subscribe on Twitch
        * Donate (1-time or monthly)
+       * (License Plate!!!)[https://www.techlahoma.org/license-plate]
        * Ask your company to [sponsor](https://donate.techlahoma.org/sponsorship)!
        * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
    * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
