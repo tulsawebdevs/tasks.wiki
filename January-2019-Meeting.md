@@ -29,6 +29,7 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
    * Note: Do introductions in each break-out group
    * Prolog: A Prologue by Aaron Krauss
    * Code for Tulsa: 2019 Projects & How to Get Involved
+   * Tulsa Computer Systems: Chronos Event Capturing Framework by Nick Calibey
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/January-2019-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
