@@ -1,7 +1,7 @@
 **RSVP**:
 * [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/sjqstpyzdbxb/)
 
-**When**: Monday, January 21th @ 6pm
+**When**: Monday, February 18th @ 6pm
 
 **Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking), [YouTube](https://www.youtube.com/watch?v=8U5N2J67XJA)
 
