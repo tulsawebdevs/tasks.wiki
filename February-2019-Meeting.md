@@ -33,6 +33,7 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
    * Note: Do introductions in each break-out group
    * Writing Rust for the Web with Wasm by Greg Tatum
    * (Code for Tulsa) New OSCN API Tools by Daniel Ashcraft
+   * Tulsa Systems: Learning Go: The Beginning
    * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/February-2019-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
