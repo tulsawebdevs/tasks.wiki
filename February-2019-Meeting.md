@@ -27,6 +27,7 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * Feb 20: Free Coworking @ 36°N
   * Feb 23: Digital Privacy & Security Workshop @ Tulsa Library
   * Feb 26: Tulsa Lambda Lunch: [Pure FP Web Apps in AWS Lambda using Http4s](https://www.meetup.com/Tulsa-Lambda-Lunch/events/258889057/)
+  * March 12: Tulsa UX - March's meetup is our semi-annual Lightining Talk series. Event begins at 6pm at 36&deg;N. If you're interested in speaking, please submit your talk idea here: [http://tulsaux.com/lightning](http://tulsaux.com/lightning) 
   * March 23: Django Girls Tulsa
   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/February-2019-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
