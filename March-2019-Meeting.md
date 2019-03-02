@@ -28,9 +28,9 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * March 20: Free Coworking @ 36°N
   * March 23: Django Girls Tulsa
   * March 26: Tulsa Lambda Lunch: [Pure FP Web Apps in AWS Lambda using Http4s](https://www.meetup.com/Tulsa-Lambda-Lunch/events/258889057/)
-  * [Edit this page to add an announcement](March-2019-Meeting/_edit)
+  * [Edit this page to add an announcement](_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
-   * [Edit this page to add a break-out session](March-2019-Meeting/_edit)
+   * [Edit this page to add a break-out session](_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
