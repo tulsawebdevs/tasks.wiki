@@ -32,6 +32,9 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * ( Mini-session ) Let's review the Python Standard Library! - Patrick Forringer
+   * Django Girls InstallFest
+   * Lightning Talks!
+     * HTTP, Luke Crouch
    * [Edit this page to add a break-out session](March-2019-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
