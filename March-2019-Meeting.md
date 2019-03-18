@@ -36,6 +36,7 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
    * Lightning Talks!
      * HTTP, Luke Crouch
      * TinyDB, John Dungan
+     * AWS Lex bot & Lambda, Dylan Allen
    * [Edit this page to add a break-out session](March-2019-Meeting/_edit)
 3. 8pm: Leave to another venue
    * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
