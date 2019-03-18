@@ -31,6 +31,7 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * [Edit this page to add an announcement](March-2019-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
+   * ( Mini-session ) Code for Tulsa Food Security Projects: Summer Meals Map + SNAP Screener - Chris Doe & Carlos Moreno
    * ( Mini-session ) Let's review the Python Standard Library! - Patrick Forringer
    * Django Girls InstallFest
    * Lightning Talks!
