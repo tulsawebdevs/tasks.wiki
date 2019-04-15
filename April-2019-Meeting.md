@@ -25,6 +25,10 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
     * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
   * March 22: Django Girls Tulsa - recap!
+  * April 17: Free Coworking Day at 36°N
+  * April 19: Fireside Chat with Aniq Rahman at 9am at 36°N, (founder of MOAT)
+  * April 22: How to Build a Website: More Traffic Is a Good Thing at 6pm at 36°N
+  * April 24: Tulsa Data Science: Data Science Infrastructure at 6:30pm at 36°N
   * May 7: Hack Night!
   * May 17th: [200 OK!](200ok.us) Early Bird Tickets on sale now!
   * [Edit this page to add an announcement](April-2019-Meeting/_edit)
