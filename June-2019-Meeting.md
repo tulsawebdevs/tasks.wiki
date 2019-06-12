@@ -16,7 +16,6 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * Check out [all the Techlahoma meetups](https://kacollins.github.io/meetupgator/)
   * [Techlahoma Help Wanted Board](https://techlahoma.github.io/help-wanted/)!
   * Ways to support Techlahoma:
-    * Send in your [License Plate](https://www.techlahoma.org/license-plate) applications by the end of the month!
     * Amazon Smile
     * Subscribe on Twitch
     * Donate (1-time or monthly)
