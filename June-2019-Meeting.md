@@ -24,7 +24,8 @@ _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to su
   * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
     * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
   * Huge thanks to Hunger Free OK for sponsoring tonight. Please check out Code for Tulsa + Hunger Free OK's project,[Meals 4 Kids](https://meals4kidsok.org/) and spread the word this summer about this great resource for finding summer meals. 
-  * [Edit this page to add an announcement](June-2019-Meeting/_edit)
+  * Tulsa Legal Hackers - Hackathon -- July 13 
+  *[Edit this page to add an announcement](June-2019-Meeting/_edit)
 2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
    * Note: Do introductions in each break-out group
    * Break-out: 
