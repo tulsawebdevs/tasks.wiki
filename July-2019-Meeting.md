@@ -10,6 +10,7 @@
 1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
    * Thanks for joining us today. We're here thanks to sponsors ...
      * Hunger Free OK (food) and Project Make It (for stream & capture)
+     * LOBECK TAYLOR FAMILY FOUNDATION!
    * ... and volunteers, speakers, and Techlahoma. What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on over 30 monthly meetups, 2 annual conferences, and sponsors free local events. Please be sure to read our [Code of Conduct](https://www.techlahoma.org/code-of-conduct/) and reach out to someone on the [Conduct Committee](https://www.techlahoma.org/incident/) if you feel there has been a violation of the Code of Conduct.
 
 _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to support the grassroots tech community of Oklahoma. Learn more at techlahoma.org and help out:
