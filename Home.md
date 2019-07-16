@@ -8,7 +8,7 @@ RSVP on [MeetUp](https://www.meetup.com/Tulsa-Web-Devs/).
 - [Meeting Template](Meeting-Template)
 
 ## 2019
-- [August 2019 Meeting](August-2019-Meeting)
+- [August 2019 Meeting](August-2019-Meeting) ⭐️
 - [July 2019 Meeting](July-2019-Meeting)
 - [June 2019 Meeting](June-2019-Meeting)
 - [April 2019 Meeting](April-2019-Meeting)
