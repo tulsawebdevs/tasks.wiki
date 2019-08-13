@@ -21,15 +21,16 @@
         - [Donate](https://donate.techlahoma.org/) (1-time or monthly)
         - Ask your company to [sponsor](https://donate.techlahoma.org/sponsorship)!
         - Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
-- 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
+- 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks, and offices for a monthly fee. You can find more info at the front desk.
     - [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
-- Did you go to 200ok? We want your opnion! Fill out our survey to make next year's conference better AND enter to win a free ticket! [http://bit.ly/200ok2019Survey](http://bit.ly/200ok2019Survey) 
+- Did you go to 200ok? We want your opinion! Fill out our survey to make next year's conference better AND enter to win a free ticket! [http://bit.ly/200ok2019Survey](http://bit.ly/200ok2019Survey) 
 - [*Edit this page to add an announcement*](August-2019-Meeting/_edit)
 - Break out presentation pitches (5 minutes each)
 
 ### 6:30pm - 7:20pm: Break out into sessions
 
 - Note: Do introductions in each break-out group
+- GraphQL in Django apps, how to get started
 - [*Edit this page to add a break-out session*](August-2019-Meeting/_edit)
 
 ### 8pm: Leave to another venue
