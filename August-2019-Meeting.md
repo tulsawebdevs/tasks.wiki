@@ -32,6 +32,8 @@
 - Note: Do introductions in each break-out group
 - GraphQL in Django apps, how to get started
 - Learn some machines in 60 minutes or less (with Fast.ai)
+- Explore Server Side Blazor, Paul Clark.
+- Code Katas, Adam Recvlohe
 - [*Edit this page to add a break-out session*](August-2019-Meeting/_edit)
 
 ### 8pm: Leave to another venue
