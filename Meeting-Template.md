@@ -1,18 +1,42 @@
-**RSVP**:
-* [Meetup](https://www.meetup.com/Tulsa-Web-Devs/)
+- [ ] Update Meetup URL
+- [ ] Update Date
+- [ ] Update Food Sponsor
+- [ ] Remove Checklist
+---
 
-**When**: Monday, {Month} {Date} @ 6pm
+**RSVP**: [Meetup](https://www.meetup.com/Tulsa-Web-Devs/events/) `← UPDATE MEETUP URL HERE`  
+**When**: Monday, `DATE HERE` @ 6pm  
+**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), [YouTube](https://www.youtube.com/channel/UCqxOg-OSKPSkNyQkrE3tHAQ)  
 
-**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), [Parking (pdf)](https://github.com/tulsawebdevs/tasks/blob/master/36N-parking.pdf)
+## Agenda
 
-**Agenda**:
+### 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches
 
-1. 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches (5 minutes each):
-   * [Edit this page to add an announcement](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
-2. 6:30pm - 7:20pm: Break out into sessions/sub-groups:
-   * Note: Do introductions in each break-out group
-   * [Edit this page to add a break-out session](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
-4. 7:30pm: [Meta] meeting
-   * [Edit this page to add a meta meeting agenda item](https://github.com/tulsawebdevs/tasks/wiki/{month}-Meeting/_edit)
-5. 8pm: Leave to another venue
-   * Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
+- Thanks for joining us today. We're here thanks to sponsors ...
+    - [TEKsystems](https://www.teksystems.com/) (food) `← UPDATE FOOD SPONSOR`
+    - Project Make It (for stream & capture)
+    - [LOBECK TAYLOR FAMILY FOUNDATION](https://lobecktaylor.com/)
+    - ... and volunteers, speakers, and [Techlahoma](https://www.techlahoma.org/). What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on over 30 monthly meetups, 2 annual conferences, and sponsors free local events. Please be sure to read our [Code of Conduct](https://www.techlahoma.org/code-of-conduct/) and reach out to someone on the [Conduct Committee](https://www.techlahoma.org/incident/) if you feel there has been a violation of the Code of Conduct.
+
+- _**DID YOU KNOW THE AVERAGE TWD MEETUP COSTS ABOUT $200?**_ We do all this to support the grassroots tech community of Oklahoma. Learn more at [techlahoma.org](https://www.techlahoma.org/) and help out:
+    - Check out [all the Techlahoma meetups](https://kacollins.github.io/meetupgator/)
+    - [Techlahoma Help Wanted Board](https://techlahoma.github.io/help-wanted/)!
+    - Ways to support Techlahoma: [Get involved!](https://www.techlahoma.org/get-involved)
+        - Amazon Smile - [Set your charity](https://smile.amazon.com/gp/chpf/homepage/ref=smi_se_scyc_srch_stsr?q=techlahoma)
+        - Subscribe on [Twitch](https://www.twitch.tv/techlahoma)
+        - [Donate](https://donate.techlahoma.org/) (1-time or monthly)
+        - Ask your company to [sponsor](https://donate.techlahoma.org/sponsorship)!
+        - Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
+- 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks, and offices for a monthly fee. You can find more info at the front desk.
+    - [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa JS](https://www.meetup.com/TulsaJS/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa Lambda Lunch](https://www.meetup.com/Tulsa-Lambda-Lunch/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
+- [*Edit this page to add an announcement*](./_edit)
+- Break out presentation pitches (5 minutes each)
+
+### 6:30pm - 7:20pm: Break out into sessions
+
+- Note: Do introductions in each break-out group
+- [*Edit this page to add a break-out session*](./_edit)
+
+### 8pm: Leave to another venue
+
+- Typically [Prairie Brewpub](https://www.yelp.com/biz/prairie-brewpub-tulsa) (Right next door to 36°N)
