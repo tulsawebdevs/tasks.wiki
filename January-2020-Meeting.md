@@ -2,7 +2,7 @@
 
 **When**: Monday, January 20 @ 6pm
 
-**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking), [YouTube](https://www.youtube.com/watch?v=-7CN-fgYh0U)
+**Where**: [36°N](http://36degreesnorth.co/), [36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457), (Parking), [Twitch](https://www.twitch.tv/techlahoma)
 
 **Agenda**
 
