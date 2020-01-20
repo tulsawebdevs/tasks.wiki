@@ -6,10 +6,10 @@
 
 **Agenda**
 
-6pm - 6:20pm: Eat, mingle, announcements & presentation pitches
+6pm - 6:20pm: Eat, mingle, announcements & lightening talks
 
     Thanks for joining us today. We're here thanks to sponsors ...
-        * TEKsystems (food) 
+        * TEK Systems (food) 
         * Project Make It (for stream & capture)
         * LOBECK TAYLOR FAMILY FOUNDATION
         * ... and volunteers, speakers, and Techlahoma. What is Techlahoma? Techlahoma is a non-profit volunteer-run organization that puts on over 30 monthly meetups, 2 annual conferences, and sponsors free local events. Please be sure to read our Code of Conduct and reach out to someone on the Conduct Committee if you feel there has been a violation of the Code of Conduct.
@@ -26,14 +26,13 @@
   * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
     * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
 
-    Edit this page to add an announcement
+6:30pm - 8:00pm: Lightening Talks
 
-    Break out presentation pitches (5 minutes each)
-
-6:30pm - 7:20pm: Break out into sessions
-
-    Note: Do introductions in each break-out group
-    Edit this page to add a break-out session
+    * DeQuan Coronado
+    * Luke Crouch
+    * John Dungan
+    * Kendall Werts
+    * SeYeon Kim
 
 8pm: Leave to another venue
 
