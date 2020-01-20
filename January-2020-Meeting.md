@@ -24,7 +24,7 @@
     * Ask your company to [sponsor](https://donate.techlahoma.org/sponsorship)!
     * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
   * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
-    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
+    * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/),  [Tulsa Lambda Lunch] and all of your event-going needs.
 
     * Welcome  DeQuan Coronado. GOGO MOBILE—Connecting mobile independent business to communities through technology. ShadowTrek—A tracking software application for the purpose of protecting brand integrity with the community in mind.
 
