@@ -8,7 +8,7 @@
 
 6pm - 6:20pm: Eat, mingle, announcements & presentation pitches
 
-Thanks for joining us today. We're here thanks to sponsors: 
+Thanks for joining us today. We're also streaming on twitch.tv/techlahoma. We're here thanks to sponsors: 
 
 * TEKsystems (food) 
 
