@@ -29,7 +29,7 @@ Thanks for joining us today. We're also streaming on twitch.tv/techlahoma. We're
     * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
   * 36 Degrees North donates this space for us to meet. They also offer free workshops as well as coworking, desks and offices for a monthly fee. You can find more info at the front desk.
     * [36°N Calendar](http://www.36degreesnorth.co/calendar/) for upcoming [Tulsa Data Science](https://www.meetup.com/Tulsa-Data-Science-Meetup/), [Tulsa Agile Practitioners](https://www.meetup.com/TulsaAgilePractitioners/), [Tulsa Game Developers](https://www.meetup.com/Tulsa-Game-Developers/), [Tulsa UX](https://www.meetup.com/Tulsa-UX-User-Group/) and all of your event-going needs.
-
+    * 200 OK is 15! CFP is open! Sponsorships are open!
     * Welcome  DeQuan Coronado. GOGO MOBILE—Connecting mobile independent business to communities through technology. ShadowTrek—A tracking software application for the purpose of protecting brand integrity with the community in mind.
     * Code for America [Summit](https://www.codeforamerica.org/summit) March 9-11 in Washington D.C. If you're interested in attending, ask Carlos Moreno for more details, discount tickets, etc.
 
