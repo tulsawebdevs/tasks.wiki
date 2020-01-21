@@ -23,7 +23,7 @@ Thanks for joining us today. We're also streaming on twitch.tv/techlahoma. We're
   * [Techlahoma Help Wanted Board](https://techlahoma.github.io/help-wanted/)!
   * Ways to support Techlahoma:
     * [Amazon Smile](https://smile.amazon.com/gp/chpf/homepage/ref=smi_se_scyc_srch_stsr?q=techlahoma)
-    * Subscribe on [Twitch](https://www.techlahoma.org/subscribe-to-our-livestream)
+    * Subscribe on [Twitch](https://www.techlahoma.org/subscribe-to-our-livestream) If you are watching via Twitch and have subscribed in the past and your subscription expired, you need to manually renew it. Subscriptions don't auto-renew. 
     * [Donate](https://donate.techlahoma.org/) (1-time or monthly)
     * Ask your company to [sponsor](https://donate.techlahoma.org/sponsorship)!
     * Buy some merch from the [store](https://www.techlahoma.org/store) (~$5-10 proceeds per item)!
